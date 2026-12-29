@@ -1,0 +1,147 @@
+{
+ "septoria_leaf_spot": {
+  "top": [
+   {
+    "label": "Tomato___Septoria_leaf_spot",
+    "confidence": 0.8726856708526611
+   },
+   {
+    "label": "Tomato___Late_blight",
+    "confidence": 0.036447878926992416
+   },
+   {
+    "label": "Tomato___Early_blight",
+    "confidence": 0.021409833803772926
+   }
+  ],
+  "severity_reported": 64.98592015901939,
+  "severity_calc": 64.98592015901939,
+  "keys": [
+   "rgb",
+   "lesion",
+   "leaf",
+   "leaves",
+   "pts",
+   "severity",
+   "per_leaf",
+   "leaf_frac",
+   "lesion_frac"
+  ]
+ },
+ "early_blight": {
+  "top": [
+   {
+    "label": "Tomato___Early_blight",
+    "confidence": 0.8722634315490723
+   },
+   {
+    "label": "Tomato___Late_blight",
+    "confidence": 0.03322310000658035
+   },
+   {
+    "label": "Tomato___Leaf_Mold",
+    "confidence": 0.030004039406776428
+   }
+  ],
+  "severity_reported": 56.64098004346967,
+  "severity_calc": 56.64098004346967,
+  "keys": [
+   "rgb",
+   "lesion",
+   "leaf",
+   "leaves",
+   "pts",
+   "severity",
+   "per_leaf",
+   "leaf_frac",
+   "lesion_frac"
+  ]
+ },
+ "late_blight": {
+  "top": [
+   {
+    "label": "Tomato___Late_blight",
+    "confidence": 0.9313762187957764
+   },
+   {
+    "label": "Tomato___Bacterial_spot",
+    "confidence": 0.013208035379648209
+   },
+   {
+    "label": "Tomato___Tomato_mosaic_virus",
+    "confidence": 0.00923775415867567
+   }
+  ],
+  "severity_reported": 11.355769869041184,
+  "severity_calc": 11.355769869041184,
+  "keys": [
+   "rgb",
+   "lesion",
+   "leaf",
+   "leaves",
+   "pts",
+   "severity",
+   "per_leaf",
+   "leaf_frac",
+   "lesion_frac"
+  ]
+ },
+ "bacterial_spot": {
+  "top": [
+   {
+    "label": "Tomato___Bacterial_spot",
+    "confidence": 0.8859975337982178
+   },
+   {
+    "label": "Tomato___Septoria_leaf_spot",
+    "confidence": 0.02493543177843094
+   },
+   {
+    "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "confidence": 0.01395513117313385
+   }
+  ],
+  "severity_reported": 4.172491390773637,
+  "severity_calc": 4.1724913907736365,
+  "keys": [
+   "rgb",
+   "lesion",
+   "leaf",
+   "leaves",
+   "pts",
+   "severity",
+   "per_leaf",
+   "leaf_frac",
+   "lesion_frac"
+  ]
+ },
+ "leaf_mold": {
+  "top": [
+   {
+    "label": "Tomato___Leaf_Mold",
+    "confidence": 0.911026120185852
+   },
+   {
+    "label": "Tomato___Late_blight",
+    "confidence": 0.015082862228155136
+   },
+   {
+    "label": "Tomato___Septoria_leaf_spot",
+    "confidence": 0.012088777497410774
+   }
+  ],
+  "severity_reported": 39.495345875482755,
+  "severity_calc": 39.495345875482755,
+  "keys": [
+   "rgb",
+   "lesion",
+   "leaf",
+   "leaves",
+   "pts",
+   "severity",
+   "per_leaf",
+   "leaf_frac",
+   "lesion_frac"
+  ]
+ }
+}

@@ -1,0 +1,822 @@
+{
+ "s1 (epoch_12) +TTA": {
+  "tta": true,
+  "val": {
+   "PlantDoc": {
+    "n": 64,
+    "accuracy": 0.59375,
+    "macro_precision": 0.6275568181818182,
+    "macro_recall": 0.6239697802197802,
+    "macro_f1": 0.6165751090379237
+   },
+   "CCMT": {
+    "n": 457,
+    "accuracy": 0.7111597374179431,
+    "macro_precision": 0.6920411910096376,
+    "macro_recall": 0.7407155924901707,
+    "macro_f1": 0.7091684669089466
+   },
+   "PlantSeg": {
+    "n": 70,
+    "accuracy": 0.7,
+    "macro_precision": 0.6737125619478562,
+    "macro_recall": 0.6590964590964592,
+    "macro_f1": 0.6506122448979593
+   },
+   "FIELD": {
+    "n": 591,
+    "field_acc_mean": 0.6683032458059811,
+    "field_f1_mean": 0.6587852736149432,
+    "field_acc_pooled": 0.6971235194585449
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.5019011406844106,
+    "macro_precision": 0.43974810791525276,
+    "macro_recall": 0.4396482118704341,
+    "macro_f1": 0.4322579229152839
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.6947449768160742,
+    "macro_precision": 0.6651343875010624,
+    "macro_recall": 0.720854661630911,
+    "macro_f1": 0.6843127349081919
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.672,
+    "macro_precision": 0.6626297512011797,
+    "macro_recall": 0.6434527376315552,
+    "macro_f1": 0.6445997719099827
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.6228820391668283,
+    "field_f1_mean": 0.5870568099111528,
+    "field_acc_pooled": 0.6629013079667063
+   }
+  },
+  "pv_val_acc": 0.9308920704845814
+ },
+ "Baseline": {
+  "tta": false,
+  "val": {
+   "PlantDoc": {
+    "n": 64,
+    "accuracy": 0.203125,
+    "macro_precision": 0.12075062034739453,
+    "macro_recall": 0.17884615384615385,
+    "macro_f1": 0.11054804804804805
+   },
+   "CCMT": {
+    "n": 457,
+    "accuracy": 0.33260393873085337,
+    "macro_precision": 0.24437363949160873,
+    "macro_recall": 0.23396883289124668,
+    "macro_f1": 0.20433175894340944
+   },
+   "PlantSeg": {
+    "n": 70,
+    "accuracy": 0.2714285714285714,
+    "macro_precision": 0.2778151260504202,
+    "macro_recall": 0.23406593406593407,
+    "macro_f1": 0.2101517298648783
+   },
+   "FIELD": {
+    "n": 591,
+    "field_acc_mean": 0.26905250338647496,
+    "field_f1_mean": 0.17501051228544526,
+    "field_acc_pooled": 0.311336717428088
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.20532319391634982,
+    "macro_precision": 0.2234977356520545,
+    "macro_recall": 0.17273705718150162,
+    "macro_f1": 0.11899389165909612
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.3462132921174652,
+    "macro_precision": 0.6470333880678708,
+    "macro_recall": 0.26981100079812403,
+    "macro_f1": 0.23982557146857353
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.288,
+    "macro_precision": 0.2782144039343642,
+    "macro_recall": 0.23158691320331187,
+    "macro_f1": 0.19011815252416753
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.279845495344605,
+    "field_f1_mean": 0.18297920521727906,
+    "field_acc_pooled": 0.31985731272294887
+   }
+  },
+  "pv_val_acc": 0.9350220264317181
+ },
+ "Baseline +TTA": {
+  "tta": true,
+  "val": {
+   "PlantDoc": {
+    "n": 64,
+    "accuracy": 0.25,
+    "macro_precision": 0.27513736263736266,
+    "macro_recall": 0.21881868131868132,
+    "macro_f1": 0.16287463450292397
+   },
+   "CCMT": {
+    "n": 457,
+    "accuracy": 0.31947483588621445,
+    "macro_precision": 0.33347787081339714,
+    "macro_recall": 0.2391467727674624,
+    "macro_f1": 0.20816083927484566
+   },
+   "PlantSeg": {
+    "n": 70,
+    "accuracy": 0.3142857142857143,
+    "macro_precision": 0.2808941151544044,
+    "macro_recall": 0.26703296703296703,
+    "macro_f1": 0.22655122655122656
+   },
+   "FIELD": {
+    "n": 591,
+    "field_acc_mean": 0.2945868500573096,
+    "field_f1_mean": 0.19919556677633207,
+    "field_acc_pooled": 0.311336717428088
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.21673003802281368,
+    "macro_precision": 0.19912700279672757,
+    "macro_recall": 0.17843506287950733,
+    "macro_f1": 0.12435502105887501
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.36398763523956723,
+    "macro_precision": 0.6379656196516662,
+    "macro_recall": 0.2785268055629106,
+    "macro_f1": 0.24720058464445566
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.288,
+    "macro_precision": 0.28869047619047616,
+    "macro_recall": 0.2426127581762756,
+    "macro_f1": 0.20295867383827498
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.289572557754127,
+    "field_f1_mean": 0.19150475984720186,
+    "field_acc_pooled": 0.33531510107015455
+   }
+  },
+  "pv_val_acc": 0.9485132158590308
+ },
+ "E4": {
+  "tta": false,
+  "val": {
+   "PlantDoc": {
+    "n": 64,
+    "accuracy": 0.703125,
+    "macro_precision": 0.7351190476190477,
+    "macro_recall": 0.7019001831501832,
+    "macro_f1": 0.6891360953860954
+   },
+   "CCMT": {
+    "n": 457,
+    "accuracy": 0.36323851203501095,
+    "macro_precision": 0.5775797667245035,
+    "macro_recall": 0.31911201723197324,
+    "macro_f1": 0.38470533903680726
+   },
+   "PlantSeg": {
+    "n": 70,
+    "accuracy": 0.4714285714285714,
+    "macro_precision": 0.5585753532182104,
+    "macro_recall": 0.4291208791208792,
+    "macro_f1": 0.4508613672406776
+   },
+   "FIELD": {
+    "n": 591,
+    "field_acc_mean": 0.5125973611545275,
+    "field_f1_mean": 0.5082342672211935,
+    "field_acc_pooled": 0.4128595600676819
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.4068441064638783,
+    "macro_precision": 0.3621607567280216,
+    "macro_recall": 0.3477055865944755,
+    "macro_f1": 0.3311988094831586
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.3562596599690881,
+    "macro_precision": 0.6036706993810566,
+    "macro_recall": 0.31563879791747435,
+    "macro_f1": 0.3883294801197003
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.424,
+    "macro_precision": 0.4702681367815451,
+    "macro_recall": 0.4240842856667285,
+    "macro_f1": 0.42709155728337317
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.3957012554776555,
+    "field_f1_mean": 0.38220661562874403,
+    "field_acc_pooled": 0.3692033293697979
+   }
+  },
+  "pv_val_acc": 0.9212555066079295
+ },
+ "E4 +TTA": {
+  "tta": true,
+  "val": {
+   "PlantDoc": {
+    "n": 64,
+    "accuracy": 0.703125,
+    "macro_precision": 0.7275297619047618,
+    "macro_recall": 0.7101419413919414,
+    "macro_f1": 0.6999719456956299
+   },
+   "CCMT": {
+    "n": 457,
+    "accuracy": 0.36980306345733044,
+    "macro_precision": 0.5778730285309233,
+    "macro_recall": 0.312156559813383,
+    "macro_f1": 0.38214770192826397
+   },
+   "PlantSeg": {
+    "n": 70,
+    "accuracy": 0.42857142857142855,
+    "macro_precision": 0.4090066795949149,
+    "macro_recall": 0.4097680097680097,
+    "macro_f1": 0.40370355834641547
+   },
+   "FIELD": {
+    "n": 591,
+    "field_acc_mean": 0.500499830676253,
+    "field_f1_mean": 0.49527440199010314,
+    "field_acc_pooled": 0.4128595600676819
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.4448669201520912,
+    "macro_precision": 0.4360826127130475,
+    "macro_recall": 0.3800874434207768,
+    "macro_f1": 0.3706379118170616
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.3755795981452859,
+    "macro_precision": 0.6094829010583451,
+    "macro_recall": 0.32277645330266236,
+    "macro_f1": 0.39562884811110693
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.456,
+    "macro_precision": 0.47895579521163784,
+    "macro_recall": 0.45016595489355904,
+    "macro_f1": 0.45007276414839437
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.4254821727657924,
+    "field_f1_mean": 0.40544650802552096,
+    "field_acc_pooled": 0.3923900118906064
+   }
+  },
+  "pv_val_acc": 0.9317180616740088
+ },
+ "E5": {
+  "tta": false,
+  "val": {
+   "PlantDoc": {
+    "n": 64,
+    "accuracy": 0.5625,
+    "macro_precision": 0.6529761904761904,
+    "macro_recall": 0.6003663003663005,
+    "macro_f1": 0.5848257006151742
+   },
+   "CCMT": {
+    "n": 457,
+    "accuracy": 0.6323851203501094,
+    "macro_precision": 0.7223689399482143,
+    "macro_recall": 0.6396678118592095,
+    "macro_f1": 0.635290404040404
+   },
+   "PlantSeg": {
+    "n": 70,
+    "accuracy": 0.7714285714285715,
+    "macro_precision": 0.8067226890756303,
+    "macro_recall": 0.7596459096459096,
+    "macro_f1": 0.766515992361857
+   },
+   "FIELD": {
+    "n": 591,
+    "field_acc_mean": 0.6554378972595604,
+    "field_f1_mean": 0.6622106990058118,
+    "field_acc_pooled": 0.6412859560067682
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.3574144486692015,
+    "macro_precision": 0.3434983247770972,
+    "macro_recall": 0.31562351229017893,
+    "macro_f1": 0.30135526300477966
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.60741885625966,
+    "macro_precision": 0.6767756465262276,
+    "macro_recall": 0.5979864859112726,
+    "macro_f1": 0.5779706075746932
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.512,
+    "macro_precision": 0.5449947286067301,
+    "macro_recall": 0.5018078878410447,
+    "macro_f1": 0.49161577674548085
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.4922777683096205,
+    "field_f1_mean": 0.4569805491083179,
+    "field_acc_pooled": 0.5612366230677764
+   }
+  },
+  "pv_val_acc": 0.9091409691629956
+ },
+ "E5 +TTA": {
+  "tta": true,
+  "val": {
+   "PlantDoc": {
+    "n": 64,
+    "accuracy": 0.53125,
+    "macro_precision": 0.601973026973027,
+    "macro_recall": 0.578598137973138,
+    "macro_f1": 0.5526692605639973
+   },
+   "CCMT": {
+    "n": 457,
+    "accuracy": 0.6301969365426696,
+    "macro_precision": 0.7617825225058932,
+    "macro_recall": 0.6445227698139474,
+    "macro_f1": 0.6398881854003557
+   },
+   "PlantSeg": {
+    "n": 70,
+    "accuracy": 0.7428571428571429,
+    "macro_precision": 0.7401175854957368,
+    "macro_recall": 0.7239316239316239,
+    "macro_f1": 0.7198377717693248
+   },
+   "FIELD": {
+    "n": 591,
+    "field_acc_mean": 0.6347680264666041,
+    "field_f1_mean": 0.6374650725778926,
+    "field_acc_pooled": 0.6328257191201354
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.3916349809885932,
+    "macro_precision": 0.3654539563149029,
+    "macro_recall": 0.3438415082859528,
+    "macro_f1": 0.3235240338469089
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.6097372488408037,
+    "macro_precision": 0.6885532456837501,
+    "macro_recall": 0.6046343870854696,
+    "macro_f1": 0.5790401048973438
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.52,
+    "macro_precision": 0.5173414304993252,
+    "macro_recall": 0.4957005892339958,
+    "macro_f1": 0.4728715849458884
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.507124076609799,
+    "field_f1_mean": 0.45847857456338037,
+    "field_acc_pooled": 0.5689655172413793
+   }
+  },
+  "pv_val_acc": 0.9245594713656388
+ },
+ "s2_dinov2_vits (epoch_08) +TTA": {
+  "tta": true,
+  "val": {
+   "FIELD": {
+    "n": 591,
+    "field_acc_mean": 0.8032826013337502,
+    "field_f1_mean": 0.7931694707386449,
+    "field_acc_pooled": 0.8003384094754653
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.6463878326996197,
+    "macro_precision": 0.6859259472974907,
+    "macro_recall": 0.6781950148616815,
+    "macro_f1": 0.6783289775144833
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.8183925811437404,
+    "macro_precision": 0.8170738714841941,
+    "macro_recall": 0.8265057431984268,
+    "macro_f1": 0.8156222300155763
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.776,
+    "macro_precision": 0.7900761519182572,
+    "macro_recall": 0.7512386675100148,
+    "macro_f1": 0.7501813396653095
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.7469268046144535,
+    "field_f1_mean": 0.7480441823984564,
+    "field_acc_pooled": 0.7883472057074911
+   }
+  },
+  "pv_val_acc": 0.98568281938326
+ },
+ "s2_convnext_tiny (epoch_08)": {
+  "tta": false,
+  "val": {
+   "FIELD": {
+    "epoch": 8,
+    "train_loss": 0.6277653020620346,
+    "train_set_acc": 0.948671875,
+    "val_acc_mean": 0.8156653772012087,
+    "val_f1_mean": 0.8041414594709376,
+    "val_acc_pooled": 0.8155668358714044,
+    "sec": 946.6181871891022
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.6311787072243346,
+    "macro_precision": 0.6270944324102804,
+    "macro_recall": 0.6655122244011132,
+    "macro_f1": 0.6303301543903047
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.8400309119010819,
+    "macro_precision": 0.8417081193401782,
+    "macro_recall": 0.8497107265466878,
+    "macro_f1": 0.8411651953160502
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.792,
+    "macro_precision": 0.8031642960214389,
+    "macro_recall": 0.7731297527499964,
+    "macro_f1": 0.7720306675030872
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.7544032063751388,
+    "field_f1_mean": 0.7478420057364806,
+    "field_acc_pooled": 0.8038049940546967
+   }
+  },
+  "pv_val_acc": 0.9895374449339207
+ },
+ "ens_dinov2+convnext (w_cnx=0.4) +TTA": {
+  "tta": true,
+  "w_convnext": 0.4,
+  "val": {
+   "FIELD": {
+    "field_acc_mean": 0.8262015473585494,
+    "field_f1_mean": 0.8097295365071423,
+    "field_acc_pooled": 0.8223350253807107
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.6768060836501901,
+    "macro_precision": 0.714136140013333,
+    "macro_recall": 0.7026369515258404,
+    "macro_f1": 0.7034381989779632
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.8361669242658424,
+    "macro_precision": 0.838617848050724,
+    "macro_recall": 0.8448474868983157,
+    "macro_f1": 0.8365341842659382
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.792,
+    "macro_precision": 0.8075983782000743,
+    "macro_recall": 0.7680453901990905,
+    "macro_f1": 0.7679567373508106
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.7683243359720109,
+    "field_f1_mean": 0.7693097068649041,
+    "field_acc_pooled": 0.8079667063020214
+   }
+  },
+  "pv_val_acc": 0.990363436123348
+ },
+ "s3_convnext_tiny (epoch_08) +TTA": {
+  "tta": true,
+  "val": {
+   "FIELD": {
+    "n": 591,
+    "field_acc_mean": 0.804133778785037,
+    "field_f1_mean": 0.7896401519590911,
+    "field_acc_pooled": 0.8189509306260575
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.6463878326996197,
+    "macro_precision": 0.6957096022885496,
+    "macro_recall": 0.6819991531102642,
+    "macro_f1": 0.6792539558895303
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.8500772797527048,
+    "macro_precision": 0.8516866964320337,
+    "macro_recall": 0.8580728855337652,
+    "macro_f1": 0.8517758427827922
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.768,
+    "macro_precision": 0.7577027780809295,
+    "macro_recall": 0.7456204156818357,
+    "macro_f1": 0.7484850423564768
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.7548217041507748,
+    "field_f1_mean": 0.7598382803429331,
+    "field_acc_pooled": 0.812128418549346
+   }
+  },
+  "pv_val_acc": 0.9851321585903083
+ },
+ "ens_dino+cnx+cnxP (w=0.8/0.0/0.2) +TTA": {
+  "tta": true,
+  "weights": {
+   "dinov2_vits": 0.8,
+   "convnext_tiny": 0.0,
+   "s3_convnext_tiny": 0.2
+  },
+  "val": {
+   "FIELD": {
+    "field_acc_mean": 0.8347129962488279,
+    "field_f1_mean": 0.8213261543097934,
+    "field_acc_pooled": 0.8223350253807107
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.6501901140684411,
+    "macro_precision": 0.6911719737502814,
+    "macro_recall": 0.6803317669984337,
+    "macro_f1": 0.6811796399210586
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.8276661514683153,
+    "macro_precision": 0.8297386828106017,
+    "macro_recall": 0.8319513442948894,
+    "macro_f1": 0.8250769177015778
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.784,
+    "macro_precision": 0.7984549420307935,
+    "macro_recall": 0.7596420288545527,
+    "macro_f1": 0.7589484828862343
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.7539520885122521,
+    "field_f1_mean": 0.7550683468362903,
+    "field_acc_pooled": 0.7966706302021404
+   }
+  },
+  "pv_val_acc": 0.986784140969163
+ },
+ "s4_dinov2_vits (epoch_13)": {
+  "tta": false,
+  "val": {
+   "FIELD": {
+    "epoch": 13,
+    "train_loss": 0.6366330669820308,
+    "train_set_acc": 0.93921875,
+    "val_acc_mean": 0.7856937714910909,
+    "val_f1_mean": 0.7803044848723482,
+    "val_acc_pooled": 0.7969543147208121,
+    "sec": 574.6377549171448
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.6425855513307985,
+    "macro_precision": 0.6815029103729253,
+    "macro_recall": 0.6750952339841229,
+    "macro_f1": 0.6731669764804817
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.8168469860896446,
+    "macro_precision": 0.7997720005092575,
+    "macro_recall": 0.846857912234227,
+    "macro_f1": 0.8180242705953065
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.8,
+    "macro_precision": 0.81286151933535,
+    "macro_recall": 0.7575938977741634,
+    "macro_f1": 0.754421768707483
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.7531441791401478,
+    "field_f1_mean": 0.7485376719277571,
+    "field_acc_pooled": 0.7883472057074911
+   }
+  },
+  "pv_val_acc": 0.9862334801762115
+ },
+ "s4_convnext_tiny (epoch_12)": {
+  "tta": false,
+  "val": {
+   "FIELD": {
+    "epoch": 12,
+    "train_loss": 0.5833195506036282,
+    "train_set_acc": 0.96640625,
+    "val_acc_mean": 0.8257743305199541,
+    "val_f1_mean": 0.8118965545236012,
+    "val_acc_pooled": 0.8494077834179357,
+    "sec": 871.1004538536072
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.6311787072243346,
+    "macro_precision": 0.6286988735718319,
+    "macro_recall": 0.6684156995268107,
+    "macro_f1": 0.6319561276295383
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.8717156105100463,
+    "macro_precision": 0.8665806322932537,
+    "macro_recall": 0.8755173116717561,
+    "macro_f1": 0.867728167686043
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.76,
+    "macro_precision": 0.75969478561829,
+    "macro_recall": 0.7346629144017539,
+    "macro_f1": 0.7355775731762827
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.7542981059114604,
+    "field_f1_mean": 0.7450872894972881,
+    "field_acc_pooled": 0.8258026159334126
+   }
+  },
+  "pv_val_acc": 0.9942180616740088
+ },
+ "ens_dino16+cnx16 (equal)": {
+  "tta": false,
+  "weights": {
+   "s4_dinov2_vits": 0.5,
+   "s4_convnext_tiny": 0.5
+  },
+  "val": {
+   "FIELD": {
+    "field_acc_mean": 0.8206685683025946,
+    "field_f1_mean": 0.8084665067103572,
+    "field_acc_pooled": 0.8375634517766497
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.6539923954372624,
+    "macro_precision": 0.6967576244414199,
+    "macro_recall": 0.6886221597332708,
+    "macro_f1": 0.6870954367088836
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.8740340030911901,
+    "macro_precision": 0.865610715432513,
+    "macro_recall": 0.8816305645297028,
+    "macro_f1": 0.8710105195532349
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.816,
+    "macro_precision": 0.8255154235607287,
+    "macro_recall": 0.7818702749917171,
+    "macro_f1": 0.7835979638200684
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.7813421328428175,
+    "field_f1_mean": 0.780567973360729,
+    "field_acc_pooled": 0.8353151010701546
+   }
+  },
+  "pv_val_acc": 0.9922907488986784
+ },
+ "leafcrops on ens16 (full image only)": {
+  "tta": false,
+  "rule": "full image only",
+  "val": {
+   "FIELD": {
+    "field_acc_mean": 0.8206685683025946,
+    "field_f1_mean": 0.8084665067103572,
+    "field_acc_pooled": 0.8375634517766497
+   }
+  },
+  "test": {
+   "PlantDoc": {
+    "n": 263,
+    "accuracy": 0.6539923954372624,
+    "macro_precision": 0.6967576244414199,
+    "macro_recall": 0.6886221597332708,
+    "macro_f1": 0.6870954367088836
+   },
+   "CCMT": {
+    "n": 1294,
+    "accuracy": 0.8740340030911901,
+    "macro_precision": 0.865610715432513,
+    "macro_recall": 0.8816305645297028,
+    "macro_f1": 0.8710105195532349
+   },
+   "PlantSeg": {
+    "n": 125,
+    "accuracy": 0.816,
+    "macro_precision": 0.8255154235607287,
+    "macro_recall": 0.7818702749917171,
+    "macro_f1": 0.7835979638200684
+   },
+   "FIELD": {
+    "n": 1682,
+    "field_acc_mean": 0.7813421328428175,
+    "field_f1_mean": 0.780567973360729,
+    "field_acc_pooled": 0.8353151010701546
+   }
+  },
+  "pv_val_acc": 0.995,
+  "pv_val_note": "pipeline on 600-image PV subset; full-image PV acc on all 3,632 = 0.9923"
+ }
+}

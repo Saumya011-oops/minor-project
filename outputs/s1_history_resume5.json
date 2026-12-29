@@ -1,0 +1,45 @@
+{
+  "start_model": "tomato_mobilenetv2_finetuned.keras",
+  "epochs": 12,
+  "steps_per_epoch": 500,
+  "batch": 32,
+  "peak_lr": 6e-05,
+  "warmup": 300,
+  "weight_decay": 0.05,
+  "label_smoothing": 0.1,
+  "domain_weights": {
+    "PV": 0.34,
+    "PlantDoc": 0.22,
+    "CCMT": 0.22,
+    "PlantSeg": 0.22
+  },
+  "train_counts": {
+    "PV": 14528,
+    "PlantDoc": 383,
+    "CCMT": 2587,
+    "PlantSeg": 454
+  },
+  "undecodable_dropped": [
+    "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf curl/leaf curl185_.jpg"
+  ],
+  "history": {
+    "loss": [
+      1.1860538721084595,
+      1.130312204360962,
+      1.0862224102020264,
+      1.039804220199585,
+      1.0107197761535645,
+      0.99784255027771,
+      0.9960805177688599
+    ],
+    "set_acc": [
+      0.6671249866485596,
+      0.6905624866485596,
+      0.7153750061988831,
+      0.7360000014305115,
+      0.7524999976158142,
+      0.7596874833106995,
+      0.7605000138282776
+    ]
+  }
+}

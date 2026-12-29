@@ -1,0 +1,162 @@
+{
+ "unet": "resnet34",
+ "plantseg_test": {
+  "n": 133,
+  "mae": 14.526466165413535,
+  "median_ae": 7.769999999999996,
+  "pearson_r": 0.6120444935220711,
+  "class_exact": 0.5864661654135338,
+  "class_within1": 0.9398496240601504,
+  "mean_pred": 39.05135338345865,
+  "mean_ref": 43.59947368421052,
+  "class_confusion_ref_rows_pred_cols": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    8,
+    3,
+    0,
+    1
+   ],
+   [
+    0,
+    3,
+    20,
+    7,
+    1
+   ],
+   [
+    0,
+    1,
+    8,
+    20,
+    10
+   ],
+   [
+    1,
+    1,
+    3,
+    16,
+    30
+   ]
+  ]
+ },
+ "pv_leaf_masks": {
+  "n": 60,
+  "leaf_iou_mean": 0.8307053991130288,
+  "leaf_dice_mean": 0.8938979001500155,
+  "leaf_iou_median": 0.9049565270045827,
+  "frac_iou_ge_0.8": 0.7333333333333333,
+  "n_healthy": 5,
+  "severity_healthy_mean": 76.05333231758596,
+  "severity_diseased_mean": 55.755859633620986
+ },
+ "field_demo": [
+  {
+   "domain": "PlantDoc",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/plantdoc_tomato/Tomato leaf bacterial spot/Bacterial+Speck+-+Tomatoes.jpg",
+   "predicted_disease": "Bacterial_spot",
+   "confidence": 0.47,
+   "correct": true,
+   "severity": 15.07,
+   "raw_lesion_severity": 15.07
+  },
+  {
+   "domain": "PlantDoc",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/plantdoc_tomato/Tomato Septoria leaf spot/2STEM.jpg",
+   "predicted_disease": "Septoria_leaf_spot",
+   "confidence": 0.894,
+   "correct": true,
+   "severity": 31.32,
+   "raw_lesion_severity": 31.32
+  },
+  {
+   "domain": "PlantDoc",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/plantdoc_tomato/Tomato leaf mosaic virus/tomato-leaf-herbicide-damage.jpg",
+   "predicted_disease": "Tomato_Yellow_Leaf_Curl_Virus",
+   "confidence": 0.612,
+   "correct": false,
+   "severity": 16.78,
+   "raw_lesion_severity": 16.78
+  },
+  {
+   "domain": "PlantDoc",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/plantdoc_tomato/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg",
+   "predicted_disease": "Tomato_mosaic_virus",
+   "confidence": 0.464,
+   "correct": false,
+   "severity": 27.41,
+   "raw_lesion_severity": 27.41
+  },
+  {
+   "domain": "CCMT",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot813_.jpg",
+   "predicted_disease": "Septoria_leaf_spot",
+   "confidence": 0.877,
+   "correct": true,
+   "severity": 48.78,
+   "raw_lesion_severity": 48.78
+  },
+  {
+   "domain": "CCMT",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot940_.jpg",
+   "predicted_disease": "Septoria_leaf_spot",
+   "confidence": 0.785,
+   "correct": true,
+   "severity": 65.38,
+   "raw_lesion_severity": 65.38
+  },
+  {
+   "domain": "CCMT",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1028_.jpg",
+   "predicted_disease": "Septoria_leaf_spot",
+   "confidence": 0.569,
+   "correct": false,
+   "severity": 64.51,
+   "raw_lesion_severity": 64.51
+  },
+  {
+   "domain": "CCMT",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot1111_.jpg",
+   "predicted_disease": "Septoria_leaf_spot",
+   "confidence": 0.884,
+   "correct": true,
+   "severity": 44.57,
+   "raw_lesion_severity": 44.57
+  }
+ ],
+ "healthy": {
+  "field TEST healthy (PlantDoc+CCMT)": {
+   "n": 159,
+   "mean_severity": 6.655119806804902,
+   "median_severity": 0.0,
+   "frac_class0": 0.8238993710691824,
+   "frac_below10": 0.8616352201257862
+  },
+  "PlantVillage healthy (held out)": {
+   "n": 60,
+   "mean_severity": 52.65076773382783,
+   "median_severity": 50.82487034656111,
+   "frac_class0": 0.08333333333333333,
+   "frac_below10": 0.15
+  }
+ },
+ "settings": {
+  "sam": "facebook/sam2.1-hiera-small",
+  "lesion_thr": 0.35,
+  "max_side": 1024,
+  "classes": [
+   "0 (<1%)",
+   "1 (1-10%)",
+   "2 (10-25%)",
+   "3 (25-50%)",
+   "4 (>50%)"
+  ]
+ }
+}

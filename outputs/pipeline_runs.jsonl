@@ -1,0 +1,2 @@
+{"at": "2026-10-07T18:33:07", "stages": [{"stage": "validate", "ok": false, "seconds": 8.7}]}
+{"at": "2026-10-07T18:33:27", "stages": [{"stage": "validate", "ok": true, "seconds": 8.5}, {"stage": "field", "ok": true, "seconds": 0.0}]}

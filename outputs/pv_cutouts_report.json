@@ -1,0 +1,32 @@
+{
+ "pv_train_images": 14528,
+ "cutouts_available": 14504,
+ "status": {
+  "ok": 14504,
+  "small": 23,
+  "no_seg": 1
+ },
+ "leaf_frac_median": 0.3955841064453125,
+ "rejected_examples": [
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Early_blight/e9adf635-754d-4bc3-af3d-4b3e1bd81812___RS_Erly.B 9438.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Septoria_leaf_spot/85bec8de-5658-4162-8755-6ff26766a07d___Matt.S_CG 2724.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Septoria_leaf_spot/e6846762-b103-4573-9b76-33b2c0804e08___JR_Sept.L.S 8492.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Early_blight/c73fd35a-bc55-46c3-baf3-a943a6e396c5___RS_Erly.B 9563.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Early_blight/d6ac1972-b67c-422e-b81d-11f2f1d9ec5f___RS_Erly.B 9435.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Tomato_Yellow_Leaf_Curl_Virus/3963a2e9-e6cc-4c8c-b8d2-96c7b2aa2f5a___UF.GRC_YLCV_Lab 01587.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Late_blight/598065c7-92a5-4497-849f-4707afb0c282___RS_Late.B 5419.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Septoria_leaf_spot/8b9ca191-719d-40cf-9077-89d9534dee6b___JR_Sept.L.S 8457.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Spider_mites Two-spotted_spider_mite/e1bc3655-3e79-46d9-9e8b-38e600b73611___Com.G_SpM_FL 1753.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Early_blight/f91230c1-b28c-46fe-ab7a-329fdb689a02___RS_Erly.B 9439.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Late_blight/215565cf-2897-40f6-97b3-3dd63045242f___GHLB2 Leaf 8800.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Spider_mites Two-spotted_spider_mite/0db2da38-8650-461a-a785-814cc442f44d___Com.G_SpM_FL 1378.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Early_blight/ba19f779-d0cf-4bc7-88df-96e6080fdc96___RS_Erly.B 7599.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Late_blight/b982e973-aede-4317-92fb-b8a2385d3172___RS_Late.B 5465.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Septoria_leaf_spot/650abe19-6687-4d96-ad08-1c887b8c2a62___JR_Sept.L.S 8497.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Late_blight/1a473cad-42fc-48ca-963c-d438fbca928f___RS_Late.B 5418.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Septoria_leaf_spot/8c73d17b-4821-4e52-9627-3914f7c89bce___JR_Sept.L.S 8481.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Late_blight/93ac9f1d-6694-44db-ad77-b9b8470cab1b___GHLB2 Leaf 8796.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Late_blight/f15b868b-23ae-4e87-8053-6199c363e079___GHLB2 Leaf 8984.JPG",
+  "/Users/saumyathacker/Desktop/minor-project/data/plantvillage_tomato/Tomato___Early_blight/a67b9ba1-99ff-4826-8f7b-1b89ca61980e___RS_Erly.B 7597.JPG"
+ ]
+}

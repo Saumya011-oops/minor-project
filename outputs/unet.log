@@ -1,0 +1,36 @@
+[unet] TF 2.16.2 | GPUs: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+[unet] dataset: (800, 128, 128, 3) images, mean lesion frac = 0.029
+[unet] train 640 | val 160
+2026-09-14 14:13:40.354458: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M2
+2026-09-14 14:13:40.354490: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 8.00 GB
+2026-09-14 14:13:40.354499: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 2.67 GB
+2026-09-14 14:13:40.354515: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2026-09-14 14:13:40.354527: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+Epoch 1/12
+2026-09-14 14:13:41.441747: I tensorflow/core/grappler/optimizers/custom_graph_optimizer_registry.cc:117] Plugin optimizer for device_type GPU is enabled.
+40/40 - 34s - 846ms/step - loss: 1.2186 - val_loss: 1.1001
+Epoch 2/12
+40/40 - 29s - 723ms/step - loss: 1.0673 - val_loss: 1.0349
+Epoch 3/12
+40/40 - 30s - 746ms/step - loss: 1.0068 - val_loss: 0.9739
+Epoch 4/12
+40/40 - 29s - 714ms/step - loss: 0.9445 - val_loss: 0.9030
+Epoch 5/12
+40/40 - 29s - 713ms/step - loss: 0.8716 - val_loss: 0.7832
+Epoch 6/12
+40/40 - 29s - 727ms/step - loss: 0.7610 - val_loss: 0.6979
+Epoch 7/12
+40/40 - 29s - 724ms/step - loss: 0.6776 - val_loss: 0.6393
+Epoch 8/12
+40/40 - 29s - 722ms/step - loss: 0.6317 - val_loss: 0.6133
+Epoch 9/12
+40/40 - 29s - 724ms/step - loss: 0.6086 - val_loss: 0.5988
+Epoch 10/12
+40/40 - 29s - 727ms/step - loss: 0.5769 - val_loss: 0.5893
+Epoch 11/12
+40/40 - 29s - 726ms/step - loss: 0.5659 - val_loss: 0.5682
+Epoch 12/12
+40/40 - 29s - 728ms/step - loss: 0.5503 - val_loss: 0.5524
+[unet] val IoU=0.441  Dice=0.570 (vs pseudo-masks)
+[unet] saved /Users/saumyathacker/Desktop/minor-project/outputs/unet_predictions.png
+STATUS: U-Net (pseudo-mask) training complete.

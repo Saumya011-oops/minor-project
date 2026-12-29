@@ -1,0 +1,20 @@
+venv/
+data/
+outputs/*.keras
+outputs/*.h5
+__pycache__/
+*.pyc
+.DS_Store
+
+webapp/frontend/node_modules/
+webapp/frontend/dist/
+webapp/backend/storage/
+
+# Large artifacts (final models are published as a GitHub Release)
+plantseg.zip
+outputs/ckpt_*/
+outputs/*.pt
+*.pt
+*.pth
+*.ckpt
+.claude/settings.local.json

@@ -1,0 +1,76 @@
+Found 18160 files belonging to 10 classes.
+Using 3632 files for validation.
+2026-11-23 22:50:21.737197: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M2
+2026-11-23 22:50:21.737232: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 8.00 GB
+2026-11-23 22:50:21.737240: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 2.67 GB
+2026-11-23 22:50:21.737262: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2026-11-23 22:50:21.737277: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+2026-11-23 22:50:23.121366: I tensorflow/core/grappler/optimizers/custom_graph_optimizer_registry.cc:117] Plugin optimizer for device_type GPU is enabled.
+2026-11-23 22:50:26.684222: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:50:26.751692: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:50:37.921352: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:50:37.934142: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:50:37.935056: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:50:37.936704: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:50:38.107257: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:50:38.154318: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] Baseline: VAL 0.2691 TEST 0.2798
+2026-11-23 22:51:15.715314: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:51:15.802490: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:52:07.066299: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:52:07.098563: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:52:07.098939: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:52:07.103859: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:52:08.090034: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:52:08.506105: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] Baseline +TTA: VAL 0.2946 TEST 0.2896
+2026-11-23 22:58:48.218816: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:58:48.290879: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:58:59.912721: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:58:59.924451: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:58:59.926228: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:58:59.927123: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:59:00.102730: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:59:00.140442: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] E4: VAL 0.5126 TEST 0.3957
+2026-11-23 22:59:35.648046: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:59:35.733722: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:00:21.279577: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:00:21.294398: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:00:21.295747: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:00:21.298674: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:00:22.117784: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:00:22.169169: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] E4 +TTA: VAL 0.5005 TEST 0.4255
+2026-11-23 23:02:10.357736: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:02:10.430665: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:02:22.230549: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:02:22.242835: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:02:22.245799: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:02:22.251000: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:02:22.440572: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:02:22.495911: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] E5: VAL 0.6554 TEST 0.4923
+2026-11-23 23:03:10.264756: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:03:10.468191: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:04:10.034159: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:04:10.049240: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:04:10.051981: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:04:10.056354: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:04:11.010600: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 23:04:11.068068: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] E5 +TTA: VAL 0.6348 TEST 0.5071
+# Field-accuracy leaderboard (tomato)
+
+Selection on field-VAL only; FIELD-TEST scored once per model.
+Field acc = mean of PlantDoc / CCMT / PlantSeg test accuracies (domain-balanced). Pooled = accuracy over all 1,682 field test images.
+
+| Model | TTA | PV-val (lab) | FIELD acc (mean) | FIELD macro-F1 (mean) | FIELD pooled | PlantDoc | CCMT | PlantSeg | lab−field gap |
+|---|---|---|---|---|---|---|---|---|---|
+| Baseline | no | 93.5% | **28.0%** | 18.3% | 32.0% | 20.5% | 34.6% | 28.8% | 65.5 pts |
+| Baseline +TTA | yes | 94.9% | **29.0%** | 19.2% | 33.5% | 21.7% | 36.4% | 28.8% | 65.9 pts |
+| E4 | no | 92.1% | **39.6%** | 38.2% | 36.9% | 40.7% | 35.6% | 42.4% | 52.6 pts |
+| E4 +TTA | yes | 93.2% | **42.5%** | 40.5% | 39.2% | 44.5% | 37.6% | 45.6% | 50.6 pts |
+| E5 | no | 90.9% | **49.2%** | 45.7% | 56.1% | 35.7% | 60.7% | 51.2% | 41.7 pts |
+| E5 +TTA | yes | 92.5% | **50.7%** | 45.8% | 56.9% | 39.2% | 61.0% | 52.0% | 41.7 pts |
+| s1 (epoch_12) +TTA | yes | 93.1% | **62.3%** | 58.7% | 66.3% | 50.2% | 69.5% | 67.2% | 30.8 pts |

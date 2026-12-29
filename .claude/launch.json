@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "leaf-ledger",
+      "runtimeExecutable": "/Users/saumyathacker/Desktop/minor-project/venv/bin/uvicorn",
+      "runtimeArgs": ["webapp.backend.app:app", "--port", "8000"],
+      "cwd": "/Users/saumyathacker/Desktop/minor-project",
+      "port": 8000
+    }
+  ]
+}

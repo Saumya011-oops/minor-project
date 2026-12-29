@@ -1,0 +1,194 @@
+[
+ {
+  "ckpt": "epoch_01.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.5092314004376367,
+  "field_f1_mean": 0.44363703525598197,
+  "field_acc_pooled": 0.583756345177665
+ },
+ {
+  "ckpt": "epoch_01.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.5048133531311869,
+  "field_f1_mean": 0.4361880523498243,
+  "field_acc_pooled": 0.5922165820642978
+ },
+ {
+  "ckpt": "epoch_02.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.5372977883713661,
+  "field_f1_mean": 0.5315963106545766,
+  "field_acc_pooled": 0.5989847715736041
+ },
+ {
+  "ckpt": "epoch_02.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.5575212305928936,
+  "field_f1_mean": 0.5385204308082349,
+  "field_acc_pooled": 0.6074450084602369
+ },
+ {
+  "ckpt": "epoch_03.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.5615120610607481,
+  "field_f1_mean": 0.5668288912056917,
+  "field_acc_pooled": 0.626057529610829
+ },
+ {
+  "ckpt": "epoch_03.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.5529397207460665,
+  "field_f1_mean": 0.5587302294337412,
+  "field_acc_pooled": 0.6175972927241963
+ },
+ {
+  "ckpt": "epoch_04.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.5847556528081692,
+  "field_f1_mean": 0.5560642554939709,
+  "field_acc_pooled": 0.6311336717428088
+ },
+ {
+  "ckpt": "epoch_04.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.5965702172553923,
+  "field_f1_mean": 0.5742035813524367,
+  "field_acc_pooled": 0.6294416243654822
+ },
+ {
+  "ckpt": "epoch_05.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.5850995102636242,
+  "field_f1_mean": 0.5766357543947,
+  "field_acc_pooled": 0.6412859560067682
+ },
+ {
+  "ckpt": "epoch_05.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.6099653537563823,
+  "field_f1_mean": 0.5959955690842641,
+  "field_acc_pooled": 0.6480541455160744
+ },
+ {
+  "ckpt": "epoch_06.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.6245949254975512,
+  "field_f1_mean": 0.5895009811311483,
+  "field_acc_pooled": 0.6632825719120136
+ },
+ {
+  "ckpt": "epoch_06.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.6072451026362405,
+  "field_f1_mean": 0.5804670319714029,
+  "field_acc_pooled": 0.6666666666666666
+ },
+ {
+  "ckpt": "epoch_07.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.5840070464728561,
+  "field_f1_mean": 0.5796008694555749,
+  "field_acc_pooled": 0.6023688663282571
+ },
+ {
+  "ckpt": "epoch_07.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.6054672032926955,
+  "field_f1_mean": 0.5912775870611635,
+  "field_acc_pooled": 0.6209813874788495
+ },
+ {
+  "ckpt": "epoch_08.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.6055450270917996,
+  "field_f1_mean": 0.5894832205319732,
+  "field_acc_pooled": 0.6429780033840947
+ },
+ {
+  "ckpt": "epoch_08.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.6248778915286026,
+  "field_f1_mean": 0.607661655230645,
+  "field_acc_pooled": 0.6649746192893401
+ },
+ {
+  "ckpt": "epoch_09.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.6200550953422944,
+  "field_f1_mean": 0.603160651991864,
+  "field_acc_pooled": 0.6548223350253807
+ },
+ {
+  "ckpt": "epoch_09.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.6526613134312806,
+  "field_f1_mean": 0.6380564461366834,
+  "field_acc_pooled": 0.6785109983079526
+ },
+ {
+  "ckpt": "epoch_10.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.629578904866104,
+  "field_f1_mean": 0.6209553844511694,
+  "field_acc_pooled": 0.6582064297800339
+ },
+ {
+  "ckpt": "epoch_10.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.6455477623215587,
+  "field_f1_mean": 0.6364456628367808,
+  "field_acc_pooled": 0.6734348561759729
+ },
+ {
+  "ckpt": "epoch_11.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.6044300953422944,
+  "field_f1_mean": 0.6012123632547896,
+  "field_acc_pooled": 0.649746192893401
+ },
+ {
+  "ckpt": "epoch_11.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.6439864020006252,
+  "field_f1_mean": 0.6374552378438422,
+  "field_acc_pooled": 0.6802030456852792
+ },
+ {
+  "ckpt": "epoch_12.keras",
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.6265587553402104,
+  "field_f1_mean": 0.6216166968614537,
+  "field_acc_pooled": 0.6615905245346869
+ },
+ {
+  "ckpt": "epoch_12.keras",
+  "tta": true,
+  "n": 591,
+  "field_acc_mean": 0.6683032458059811,
+  "field_f1_mean": 0.6587852736149432,
+  "field_acc_pooled": 0.6971235194585449
+ }
+]

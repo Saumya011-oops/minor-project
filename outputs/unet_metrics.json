@@ -1,0 +1,9 @@
+{
+  "val_iou_vs_pseudomasks": 0.4412424564361572,
+  "val_dice_vs_pseudomasks": 0.5703606009483337,
+  "n_train": 640,
+  "n_val": 160,
+  "img_size": 128,
+  "epochs": 12,
+  "caveat": "IoU/Dice are vs held-out Part-B pseudo-masks, NOT human labels. Hand-labelled evaluation is the planned next step."
+}

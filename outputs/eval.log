@@ -1,0 +1,52 @@
+2026-09-03 16:08:00.011641: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M2
+2026-09-03 16:08:00.011684: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 8.00 GB
+2026-09-03 16:08:00.011693: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 2.67 GB
+2026-09-03 16:08:00.011709: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2026-09-03 16:08:00.011720: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+[eval] loaded model | 10 classes
+Found 18160 files belonging to 10 classes.
+Using 3632 files for validation.
+2026-09-03 16:08:01.620064: I tensorflow/core/grappler/optimizers/custom_graph_optimizer_registry.cc:117] Plugin optimizer for device_type GPU is enabled.
+2026-09-03 16:08:19.958587: W tensorflow/core/framework/local_rendezvous.cc:404] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+[eval] PlantVillage val accuracy = 0.9182
+                                               precision    recall  f1-score   support
+
+                      Tomato___Bacterial_spot       0.90      0.95      0.92       428
+                        Tomato___Early_blight       0.89      0.69      0.77       181
+                         Tomato___Late_blight       0.95      0.87      0.91       366
+                           Tomato___Leaf_Mold       0.87      0.92      0.89       191
+                  Tomato___Septoria_leaf_spot       0.93      0.85      0.89       374
+Tomato___Spider_mites Two-spotted_spider_mite       0.89      0.91      0.90       335
+                         Tomato___Target_Spot       0.73      0.93      0.82       285
+       Tomato___Tomato_Yellow_Leaf_Curl_Virus       1.00      0.96      0.98      1047
+                 Tomato___Tomato_mosaic_virus       0.92      0.93      0.93        87
+                             Tomato___healthy       0.95      0.99      0.97       338
+
+                                     accuracy                           0.92      3632
+                                    macro avg       0.90      0.90      0.90      3632
+                                 weighted avg       0.92      0.92      0.92      3632
+
+[eval] saved /Users/saumyathacker/Desktop/minor-project/outputs/confusion_matrix_plantvillage.png
+[eval] PlantDoc class alignment: {'Tomato Early blight leaf': 'Tomato___Early_blight', 'Tomato Septoria leaf spot': 'Tomato___Septoria_leaf_spot', 'Tomato leaf': 'Tomato___healthy', 'Tomato leaf bacterial spot': 'Tomato___Bacterial_spot', 'Tomato leaf late blight': 'Tomato___Late_blight', 'Tomato leaf mosaic virus': 'Tomato___Tomato_mosaic_virus', 'Tomato leaf yellow virus': 'Tomato___Tomato_Yellow_Leaf_Curl_Virus', 'Tomato mold leaf': 'Tomato___Leaf_Mold', 'Tomato two spotted spider mites leaf': 'Tomato___Spider_mites Two-spotted_spider_mite'}
+[eval] PlantDoc aligned images: 744
+2026-09-03 16:08:24.307843: W tensorflow/core/framework/local_rendezvous.cc:404] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+[eval] PlantDoc accuracy = 0.2594 (on 9 overlapping classes)
+                                               precision    recall  f1-score   support
+
+                      Tomato___Bacterial_spot       0.10      0.03      0.04       110
+                        Tomato___Early_blight       0.17      0.51      0.26        88
+                         Tomato___Late_blight       0.29      0.77      0.42       111
+                           Tomato___Leaf_Mold       0.33      0.04      0.08        91
+                  Tomato___Septoria_leaf_spot       0.40      0.28      0.33       150
+Tomato___Spider_mites Two-spotted_spider_mite       0.00      0.00      0.00         2
+       Tomato___Tomato_Yellow_Leaf_Curl_Virus       0.40      0.16      0.23        75
+                 Tomato___Tomato_mosaic_virus       0.00      0.00      0.00        54
+                             Tomato___healthy       0.11      0.03      0.05        63
+
+                                     accuracy                           0.26       744
+                                    macro avg       0.20      0.20      0.16       744
+                                 weighted avg       0.25      0.26      0.20       744
+
+[eval] saved /Users/saumyathacker/Desktop/minor-project/outputs/confusion_matrix_plantdoc.png
+[eval] wrote /Users/saumyathacker/Desktop/minor-project/outputs/metrics.json
+STATUS: evaluation complete.

@@ -1,0 +1,71 @@
+/Users/saumyathacker/Desktop/minor-project/venv/lib/python3.10/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[task4] models loaded (2s) unet=mps sam=cpu
+/Users/saumyathacker/Desktop/minor-project/venv/lib/python3.10/site-packages/torchvision/transforms/functional.py:154: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:219.)
+  img = torch.from_numpy(pic.transpose((2, 0, 1))).contiguous()
+[plantseg] 10/133 2.46s/img eta 5.1 min
+[plantseg] 20/133 2.50s/img eta 4.7 min
+[plantseg] 30/133 2.37s/img eta 4.1 min
+[plantseg] 40/133 2.42s/img eta 3.8 min
+[plantseg] 50/133 2.44s/img eta 3.4 min
+[plantseg] 60/133 2.47s/img eta 3.0 min
+[plantseg] 70/133 2.52s/img eta 2.6 min
+[plantseg] 80/133 2.50s/img eta 2.2 min
+[plantseg] 90/133 2.50s/img eta 1.8 min
+[plantseg] 100/133 2.51s/img eta 1.4 min
+[plantseg] 110/133 2.50s/img eta 1.0 min
+[plantseg] 120/133 2.49s/img eta 0.5 min
+[plantseg] 130/133 2.50s/img eta 0.1 min
+[plantseg] 133/133 2.51s/img eta 0.0 min
+[task4] PlantSeg severity: {"n": 133, "mae": 14.526466165413535, "median_ae": 7.769999999999996, "pearson_r": 0.6120444935220711, "class_exact": 0.5864661654135338, "class_within1": 0.9398496240601504, "mean_pred": 39.05135338345865, "mean_ref": 43.59947368421052}
+[task4] PV leaf masks: {"n": 60, "leaf_iou_mean": 0.8307053991130288, "leaf_dice_mean": 0.8938979001500155, "leaf_iou_median": 0.9049565270045827, "frac_iou_ge_0.8": 0.7333333333333333, "n_healthy": 5, "severity_healthy_mean": 76.05333231758596, "severity_diseased_mean": 55.755859633620986}
+[healthy] field TEST healthy (PlantDoc+CCMT): {"n": 159, "mean_severity": 6.655119806804902, "median_severity": 0.0, "frac_class0": 0.8238993710691824, "frac_below10": 0.8616352201257862}
+[healthy] PlantVillage healthy (held out): {"n": 60, "mean_severity": 52.65076773382783, "median_severity": 50.82487034656111, "frac_class0": 0.08333333333333333, "frac_below10": 0.15}
+# Task 4 — Disease severity with SAM 2 leaf masks
+
+Severity = diseased area / leaf area x 100. Lesions: Task 3 ResNet34 U-Net (resnet34, thr 0.35). Leaves: SAM 2.1 hiera-small prompted with a point inside each lesion (largest good-quality mask < 90% of the frame); leaf = SAM leaves + lesions.
+
+## Severity on PlantSeg tomato TEST (133 photos)
+
+Reference = same SAM leaf method, but with the HUMAN lesion mask.
+
+| MAE (pts) | Median abs. error | Pearson r | Class exact | Class within 1 | Mean pred | Mean ref |
+|---|---|---|---|---|---|---|
+| 14.5 | 7.8 | 0.61 | 59% | 94% | 39.1% | 43.6% |
+
+Severity classes: 0 (<1%), 1 (1-10%), 2 (10-25%), 3 (25-50%), 4 (>50%). Rows = reference, cols = predicted:
+
+| ref \ pred | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 8 | 3 | 0 | 1 |
+| 2 | 0 | 3 | 20 | 7 | 1 |
+| 3 | 0 | 1 | 8 | 20 | 10 |
+| 4 | 1 | 1 | 3 | 16 | 30 |
+
+## SAM 2 leaf masks vs PlantVillage segmented set (60 lab photos)
+
+Mean leaf IoU 83.1%, Dice 89.4%, median IoU 90.5%, IoU >= 80% on 73% of photos. Mean predicted severity on the 5 healthy lab leaves 76.1% (should be ~0), on diseased ones 55.8%.
+
+## Field photos (PlantDoc / CCMT test): disease + severity
+
+| Domain | Predicted disease | Conf. | Correct | Severity |
+|---|---|---|---|---|
+| PlantDoc | Bacterial_spot | 47% | yes | 15.1% |
+| PlantDoc | Septoria_leaf_spot | 89% | yes | 31.3% |
+| PlantDoc | Tomato_Yellow_Leaf_Curl_Virus | 61% | no | 16.8% |
+| PlantDoc | Tomato_mosaic_virus | 46% | no | 27.4% |
+| CCMT | Septoria_leaf_spot | 88% | yes | 48.8% |
+| CCMT | Septoria_leaf_spot | 78% | yes | 65.4% |
+| CCMT | Septoria_leaf_spot | 57% | no | 64.5% |
+| CCMT | Septoria_leaf_spot | 88% | yes | 44.6% |
+
+## Healthy photos (should be ~0% severity; never used for training/selection)
+
+| Set | n | Mean severity | Median | Class 0 (<1%) | Below 10% |
+|---|---|---|---|---|---|
+| field TEST healthy (PlantDoc+CCMT) | 159 | 6.7% | 0.0% | 82% | 86% |
+| PlantVillage healthy (held out) | 60 | 52.7% | 50.8% | 8% | 15% |
+
+Figures: task4_examples_plantseg.png, task4_scatter.png, task4_examples_lab.png, task4_examples_field.png. Per-image values: task4_severity.csv.
+STATUS: task4 complete (11.6 min)

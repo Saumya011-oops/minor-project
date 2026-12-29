@@ -1,0 +1,172 @@
+{
+  "source": "PlantSeg, Zenodo record 17719108 (plantseg.zip)",
+  "full_dataset_images": 7774,
+  "tomato_metadata_rows": 667,
+  "verified_pairs": 667,
+  "problems": {},
+  "cross_split_near_duplicates": [
+    [
+      "tomato_bacterial_leaf_spot_28.jpg",
+      "val",
+      "tomato_septoria_leaf_spot_6.jpg",
+      "train"
+    ],
+    [
+      "tomato_early_blight_193.jpg",
+      "train",
+      "tomato_early_blight_47.jpg",
+      "val"
+    ],
+    [
+      "tomato_early_blight_210.jpg",
+      "train",
+      "tomato_septoria_leaf_spot_243.jpg",
+      "test"
+    ],
+    [
+      "tomato_early_blight_28.jpg",
+      "val",
+      "tomato_early_blight_173.jpg",
+      "test"
+    ],
+    [
+      "tomato_early_blight_google_0260.jpg",
+      "train",
+      "tomato_septoria_leaf_spot_google_0205.jpg",
+      "test"
+    ],
+    [
+      "tomato_early_blight_google_0347.jpg",
+      "train",
+      "tomato_early_blight_google_0059.jpg",
+      "test"
+    ],
+    [
+      "tomato_early_blight_google_0347.jpg",
+      "train",
+      "tomato_septoria_leaf_spot_google_0070.jpg",
+      "test"
+    ],
+    [
+      "tomato_mosaic_virus_1.jpg",
+      "val",
+      "tomato_yellow_leaf_curl_virus_11.jpg",
+      "train"
+    ],
+    [
+      "tomato_mosaic_virus_13.jpg",
+      "train",
+      "tomato_yellow_leaf_curl_virus_4.jpg",
+      "test"
+    ],
+    [
+      "tomato_septoria_leaf_spot_174.jpg",
+      "train",
+      "tomato_bacterial_leaf_spot_78.jpg",
+      "test"
+    ],
+    [
+      "tomato_septoria_leaf_spot_google_0052.jpg",
+      "train",
+      "tomato_bacterial_leaf_spot_google_0163.jpg",
+      "test"
+    ]
+  ],
+  "dropped_for_leakage": [
+    "tomato_early_blight_193.jpg",
+    "tomato_early_blight_210.jpg",
+    "tomato_early_blight_28.jpg",
+    "tomato_early_blight_google_0260.jpg",
+    "tomato_early_blight_google_0347.jpg",
+    "tomato_mosaic_virus_13.jpg",
+    "tomato_septoria_leaf_spot_174.jpg",
+    "tomato_septoria_leaf_spot_6.jpg",
+    "tomato_septoria_leaf_spot_google_0052.jpg",
+    "tomato_yellow_leaf_curl_virus_11.jpg"
+  ],
+  "usable_pairs": 657,
+  "usable_by_split": {
+    "train": 451,
+    "val": 73,
+    "test": 133
+  },
+  "usable_by_disease_split": {
+    "tomato bacterial leaf spot": {
+      "train": 64,
+      "val": 9,
+      "test": 17
+    },
+    "tomato early blight": {
+      "train": 99,
+      "val": 15,
+      "test": 34
+    },
+    "tomato late blight": {
+      "train": 84,
+      "val": 14,
+      "test": 19
+    },
+    "tomato leaf mold": {
+      "train": 71,
+      "val": 13,
+      "test": 18
+    },
+    "tomato mosaic virus": {
+      "train": 28,
+      "val": 5,
+      "test": 9
+    },
+    "tomato septoria leaf spot": {
+      "train": 63,
+      "val": 13,
+      "test": 20
+    },
+    "tomato yellow leaf curl virus": {
+      "train": 42,
+      "val": 4,
+      "test": 16
+    }
+  },
+  "lesion_ratio": {
+    "mean": 0.1762155680053127,
+    "median": 0.13221804511278196,
+    "min": 0.005716779590707964,
+    "max": 0.8030446927374302
+  },
+  "exif_fixed_images": 5,
+  "image_sizes_top": [
+    [
+      "640x480",
+      15
+    ],
+    [
+      "1200x1600",
+      15
+    ],
+    [
+      "690x518",
+      13
+    ],
+    [
+      "600x380",
+      11
+    ],
+    [
+      "400x300",
+      9
+    ],
+    [
+      "600x400",
+      8
+    ],
+    [
+      "800x533",
+      7
+    ],
+    [
+      "1024x768",
+      6
+    ]
+  ],
+  "mask_encoding": "raw: 0=background, Index+1=lesion; written as binary 0/255"
+}

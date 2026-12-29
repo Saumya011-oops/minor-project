@@ -1,0 +1,6 @@
+{
+  "stage_a_epochs": 10,
+  "stage_b_epochs": 6,
+  "total_epochs": 16,
+  "best_val_accuracy": 0.9182268977165222
+}

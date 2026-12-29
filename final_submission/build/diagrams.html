@@ -1,0 +1,304 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--ink:#1D221E;--main:#2F5D3A;--main2:#447A52;--soft:#E3ECDF;--accent:#C8442F;--accsoft:#F6E1DC;--gold:#C9922B;--goldsoft:#F5EAD3;--blue:#3B6E8F;--bluesoft:#DDE8EF;--paper:#FFFFFF;--line:#B9BDB4;--mute:#5E645E;}
+body.poster{--main:#6A3FA0;--main2:#7E57B5;--soft:#EEE7F7;--accent:#E07B1F;--accsoft:#FCEBDD;--gold:#3F9B4A;--goldsoft:#E3F2E3;--blue:#3F72C4;--bluesoft:#E1EAF8;}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink)}
+.d{background:var(--paper);padding:28px 30px;display:inline-block;margin:10px;position:relative}
+h3{font-family:Georgia,serif;font-weight:normal;font-size:20px;margin:0 0 16px}
+.box{border:1.6px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff;font-size:13.5px;line-height:1.35}
+.box b{display:block;font-size:14.5px;margin-bottom:3px}
+.box small{color:var(--mute);font-size:12px}
+.tag{display:inline-block;font:600 10.5px/1 "Helvetica Neue",Arial;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--main);padding:4px 7px;border-radius:4px;margin-bottom:6px}
+.g{background:var(--soft);border-color:var(--main2)}
+.r{background:var(--accsoft);border-color:var(--accent)}
+.y{background:var(--goldsoft);border-color:var(--gold)}
+.b{background:var(--bluesoft);border-color:var(--blue)}
+.row{display:flex;align-items:center;gap:0}
+.arrow{width:34px;height:2px;background:var(--ink);position:relative;flex:none}
+.arrow:after{content:"";position:absolute;right:-1px;top:-5px;border-left:9px solid var(--ink);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.varrow{width:2px;height:26px;background:var(--ink);position:relative;margin:0 auto}
+.varrow:after{content:"";position:absolute;bottom:-1px;left:-5px;border-top:9px solid var(--ink);border-left:6px solid transparent;border-right:6px solid transparent}
+.lane{border:1.5px dashed var(--line);border-radius:14px;padding:14px;position:relative}
+.lane>.lt{position:absolute;top:-10px;left:14px;background:#fff;padding:0 6px;font:600 11px "Helvetica Neue";letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.num{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--main);color:#fff;font:700 12px/22px Arial;justify-content:center;margin-right:6px;vertical-align:middle}
+img.st{width:170px;height:170px;object-fit:cover;border-radius:8px;border:1px solid #ccc;display:block}
+.cap{font-size:12.5px;text-align:center;margin-top:6px;line-height:1.3}
+.cap b{display:block;font-size:13.5px}
+.mono{font-family:Menlo,monospace;font-size:12px}
+.n .box{font-size:15px} .n .box b{font-size:16px} .n .box small{font-size:13.5px} .n .cap{font-size:14px} .n .cap b{font-size:15px} .n .mono{font-size:13.5px}
+table.gantt{border-collapse:collapse;font-size:12.5px}
+table.gantt td,table.gantt th{border-bottom:1px solid #E5E5E0;padding:5px 0;height:30px}
+table.gantt th{font-weight:600;color:var(--mute);font-size:11.5px;text-align:left;padding-left:4px}
+.bar{height:16px;border-radius:4px;background:var(--main)}
+.ms{width:14px;height:14px;transform:rotate(45deg);background:var(--accent);display:inline-block}
+</style></head>
+<body>
+
+<!-- 1. SYSTEM ARCHITECTURE -->
+<div class="d" id="arch" style="width:1180px">
+  <div style="display:flex;gap:22px;align-items:stretch">
+    <div class="lane" style="width:250px">
+      <span class="lt">Client · browser / phone</span>
+      <div class="box g" style="margin-top:6px"><span class="tag">React + Vite</span><b>Leaf Ledger web app</b>
+        <small>Diagnose · Journal · Library · The model</small></div>
+      <div class="varrow"></div>
+      <div class="box"><b>Upload or camera</b><small>JPG / PNG / WebP, ≤ 25 MB</small></div>
+      <div class="varrow"></div>
+      <div class="box"><b>Result card</b><small>disease, confidence, severity %, damage map, action plan, "is this wrong?" feedback</small></div>
+    </div>
+    <div style="display:flex;flex-direction:column;justify-content:center;align-items:center;width:70px">
+      <div class="mono" style="text-align:center">POST<br>/api/predict</div>
+      <div class="arrow" style="margin:6px 0"></div>
+      <div class="arrow" style="transform:rotate(180deg);margin:6px 0"></div>
+      <div class="mono" style="text-align:center">JSON +<br>overlay</div>
+    </div>
+    <div class="lane" style="flex:1">
+      <span class="lt">Server · FastAPI (Python) · Apple M2 GPU (MPS)</span>
+      <div style="width:594px;margin:6px auto 0">
+      <div class="row">
+        <div class="box" style="width:150px"><b>1 · Input checks</b><small>format, size, blur & light notes</small></div>
+        <div class="arrow"></div>
+        <div class="box g" style="width:200px"><b>2 · Disease classifier</b><small>DINOv2-S + ConvNeXt-T, softmax average → 10 classes</small></div>
+        <div class="arrow"></div>
+        <div class="box r" style="width:176px"><b>3 · Lesion mask</b><small>U-Net, ResNet34 encoder, trained on human masks</small></div>
+      </div>
+      <div style="display:flex;justify-content:flex-end;padding-right:87px"><div class="varrow" style="margin:0"></div></div>
+      <div class="row" style="flex-direction:row-reverse">
+        <div class="box y" style="width:176px"><b>4 · Leaf mask</b><small>SAM 2.1, prompted with points inside each lesion</small></div>
+        <div class="arrow" style="transform:rotate(180deg)"></div>
+        <div class="box b" style="width:200px"><b>5 · Severity</b><small>lesion area ÷ leaf area → Trace / Low / Moderate / High / Severe</small></div>
+        <div class="arrow" style="transform:rotate(180deg)"></div>
+        <div class="box" style="width:150px"><b>6 · Advice</b><small>plan from disease, severity, confidence, runner-up</small></div>
+      </div></div>
+      <div style="display:flex;gap:14px;margin-top:18px">
+        <div class="box" style="flex:1;background:#FAFAF7"><b>Safety gates</b><small>not-a-leaf check (plant pixels &lt; 5 %) · low-confidence warning (&lt; 40 %) · healthy → 0 % severity</small></div>
+        <div class="box" style="flex:1;background:#FAFAF7"><b>Journal store</b><small>every scan saved; corrected labels copied to <span class="mono">data/field_tomato/</span> for retraining</small></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 2. METHODOLOGY -->
+<div class="d" id="method" style="width:1180px">
+  <div class="row" style="align-items:stretch">
+    <div class="box" style="width:180px"><span class="tag">Data</span><b>Four datasets</b><small>PlantVillage (lab, 18,160)<br>PlantDoc · CCMT · PlantSeg (field)</small></div>
+    <div class="arrow" style="align-self:center"></div>
+    <div class="box" style="width:180px"><span class="tag">Clean</span><b>Leak-free splits</b><small>perceptual-hash near-duplicate removal; field val for choices, test scored once</small></div>
+    <div class="arrow" style="align-self:center"></div>
+    <div style="display:flex;flex-direction:column;gap:10px;width:330px">
+      <div class="box g"><span class="tag">Task 1–2</span><b>Disease classification</b><small>MobileNetV2 → field fine-tuning (E4, E5) → balanced full fine-tune (S1) → DINOv2-S & ConvNeXt-T → equal ensemble</small></div>
+      <div class="box r"><span class="tag" style="background:var(--accent)">Task 3</span><b>Lesion segmentation</b><small>colour rules → pseudo-label U-Net → basic U-Net → ResNet34 U-Net (+ healthy negatives)</small></div>
+      <div class="box y"><span class="tag" style="background:var(--gold)">Task 4</span><b>Severity estimation</b><small>SAM 2 leaf mask + U-Net lesion mask → % area → 5 classes</small></div>
+    </div>
+    <div class="arrow" style="align-self:center"></div>
+    <div class="box b" style="width:170px"><span class="tag" style="background:var(--blue)">Deploy</span><b>Web application</b><small>FastAPI + React; advice engine; journal & feedback loop</small></div>
+    <div class="arrow" style="align-self:center"></div>
+    <div class="box" style="width:150px"><span class="tag">Evaluate</span><b>Held-out tests</b><small>accuracy, macro-F1, Dice, IoU, MAE, class agreement</small></div>
+  </div>
+</div>
+
+<!-- 3. SEVERITY PIPELINE WITH REAL IMAGES -->
+<div class="d" id="severity" style="width:1180px">
+  <div class="row" style="justify-content:space-between">
+    <div><img class="st" src="../assets/stages/septoria_leaf_spot_0photo.png"><div class="cap"><b>Input photo</b>classifier: Septoria leaf spot (87 %)</div></div>
+    <div class="arrow"></div>
+    <div><img class="st" src="../assets/stages/septoria_leaf_spot_1lesion.png"><div class="cap"><b>Lesion mask</b>ResNet34 U-Net</div></div>
+    <div class="arrow"></div>
+    <div><img class="st" src="../assets/stages/septoria_leaf_spot_2leaf.png"><div class="cap"><b>Leaf mask</b>SAM 2.1, lesion-point prompts</div></div>
+    <div class="arrow"></div>
+    <div><img class="st" src="../assets/stages/septoria_leaf_spot_3overlay.png"><div class="cap"><b>Damage map</b>leaf outline + lesions</div></div>
+    <div class="arrow"></div>
+    <div class="box b" style="width:250px;text-align:center;padding:16px 10px;white-space:nowrap">
+      <div style="font-family:Georgia,serif;font-size:15px">Severity = <span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.2"><span style="display:block;border-bottom:1.5px solid var(--ink);padding:0 4px">lesion pixels</span><span style="display:block">leaf pixels</span></span> × 100</div>
+      <div style="font-family:Georgia,serif;font-size:38px;color:var(--accent);margin:10px 0 4px">65.0 %</div>
+      <div class="tag" style="background:var(--accent)">Severe (≥ 50 %)</div>
+      <div style="font-size:11px;color:var(--mute);margin-top:8px;white-space:normal">Trace &lt;1 · Low &lt;10 · Moderate &lt;25 · High &lt;50 · Severe</div>
+    </div>
+  </div>
+</div>
+
+<!-- 4. EVALUATION PROTOCOL -->
+<div class="d" id="protocol" style="width:1000px">
+  <div style="display:grid;grid-template-columns:150px 1fr 1fr 1fr;gap:10px;align-items:stretch;font-size:13px">
+    <div></div>
+    <div class="box g" style="text-align:center"><b>Train</b><small>weights are learned</small></div>
+    <div class="box y" style="text-align:center"><b>Validation</b><small>picks epoch, threshold, ensemble weights</small></div>
+    <div class="box r" style="text-align:center"><b>Test</b><small>scored once, never looked at before</small></div>
+    <div class="box"><b>PlantVillage</b><small>lab</small></div>
+    <div class="box" style="text-align:center">14,528</div><div class="box" style="text-align:center">—</div><div class="box" style="text-align:center">3,632 (lab test)</div>
+    <div class="box"><b>PlantDoc</b><small>web, cluttered</small></div>
+    <div class="box" style="text-align:center">383</div><div class="box" style="text-align:center">64</div><div class="box" style="text-align:center">263</div>
+    <div class="box"><b>CCMT</b><small>Ghana farms</small></div>
+    <div class="box" style="text-align:center">2,588</div><div class="box" style="text-align:center">457</div><div class="box" style="text-align:center">1,294</div>
+    <div class="box"><b>PlantSeg</b><small>field, pixel masks</small></div>
+    <div class="box" style="text-align:center">454 · <small>seg 451</small></div><div class="box" style="text-align:center">70 · <small>seg 73</small></div><div class="box" style="text-align:center">125 · <small>seg 133</small></div>
+  </div>
+  <div style="font-size:12.5px;color:var(--mute);margin-top:12px">Near-duplicate photos (perceptual hash) shared across splits were moved or dropped before any training, so test images are genuinely unseen.</div>
+</div>
+
+<!-- 5. GANTT -->
+<div class="d" id="gantt" style="width:1100px">
+  <table class="gantt" style="width:100%">
+    <colgroup><col style="width:300px"><col span="20"></colgroup>
+    <tr><th>Activity</th><th colspan="4">Aug 2026</th><th colspan="4">Sep</th><th colspan="4">Oct</th><th colspan="4">Nov</th><th colspan="4">Dec</th></tr>
+    <tbody id="gb"></tbody>
+  </table>
+  <div style="font-size:12px;color:var(--mute);margin-top:10px"><span class="ms" style="transform:rotate(45deg) scale(.7)"></span>&nbsp; review / evaluation milestone &nbsp;&nbsp; <span style="display:inline-block;width:20px;height:10px;background:var(--main);border-radius:3px"></span> completed &nbsp;&nbsp; <span style="display:inline-block;width:20px;height:10px;background:var(--gold);border-radius:3px"></span> in progress</div>
+</div>
+
+<!-- 6. U-NET -->
+<div class="d" id="unet" style="width:980px">
+  <svg width="920" height="350" viewBox="0 0 920 350" font-family="Helvetica Neue,Arial" font-size="12">
+    <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1D221E"/></marker></defs>
+    <g id="enc"></g>
+  </svg>
+</div>
+
+<!-- 7. ENSEMBLE -->
+<div class="d" id="ensemble" style="width:900px">
+  <div class="row">
+    <div><img class="st" style="width:140px;height:140px" src="../assets/stages/late_blight_0photo.png"><div class="cap"><b>224 × 224 RGB</b>resize + normalise</div></div>
+    <div class="arrow"></div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="box g" style="width:250px"><b>DINOv2-S (ViT, 22 M params)</b><small>self-supervised on 142 M images, fine-tuned 16 epochs</small></div>
+      <div class="box g" style="width:250px"><b>ConvNeXt-T (CNN, 28 M params)</b><small>ImageNet-22k pre-training, fine-tuned 16 epochs</small></div>
+    </div>
+    <div class="arrow"></div>
+    <div class="box y" style="width:150px;text-align:center"><b>Average</b><small>½ p<sub>ViT</sub> + ½ p<sub>CNN</sub></small></div>
+    <div class="arrow"></div>
+    <div class="box r" style="width:170px"><b>Late blight · 93 %</b><small>runner-up classes kept for the advice engine</small></div>
+  </div>
+</div>
+
+
+<!-- ===== NARROW (portrait report) VARIANTS ===== -->
+<div class="d n" id="arch_n" style="width:760px;font-size:15px">
+  <div class="lane" style="padding-top:18px"><span class="lt">Client · browser / phone (React + Vite)</span>
+    <div class="row" style="justify-content:space-between">
+      <div class="box g" style="width:210px"><b>Leaf Ledger web app</b><small>Diagnose · Journal · Library · The model</small></div>
+      <div class="arrow"></div>
+      <div class="box" style="width:190px"><b>Upload or camera</b><small>JPG / PNG / WebP, ≤ 25 MB</small></div>
+      <div class="arrow"></div>
+      <div class="box" style="width:220px"><b>Result card</b><small>disease, severity %, damage map, plan, feedback</small></div>
+    </div>
+  </div>
+  <div style="display:flex;justify-content:center;gap:60px;margin:4px 0 16px">
+    <div style="text-align:center"><div class="varrow"></div><div class="mono">POST /api/predict</div></div>
+    <div style="text-align:center"><div class="mono">JSON + overlay</div><div class="varrow" style="transform:rotate(180deg)"></div></div>
+  </div>
+  <div class="lane" style="padding-top:18px"><span class="lt">Server · FastAPI · Apple M2 GPU (MPS)</span>
+    <div class="row" style="justify-content:space-between">
+      <div class="box" style="width:150px"><b>1 · Input checks</b><small>format, size, blur, light</small></div><div class="arrow"></div>
+      <div class="box g" style="width:200px"><b>2 · Disease classifier</b><small>DINOv2-S + ConvNeXt-T</small></div><div class="arrow"></div>
+      <div class="box r" style="width:200px"><b>3 · Lesion mask</b><small>ResNet34 U-Net</small></div>
+    </div>
+    <div style="display:flex;justify-content:flex-end;padding-right:99px"><div class="varrow" style="margin:0"></div></div>
+    <div class="row" style="justify-content:space-between">
+      <div class="box" style="width:150px"><b>6 · Advice</b><small>plan from disease, severity, confidence</small></div><div class="arrow" style="transform:rotate(180deg)"></div>
+      <div class="box b" style="width:200px"><b>5 · Severity</b><small>lesion ÷ leaf area → class</small></div><div class="arrow" style="transform:rotate(180deg)"></div>
+      <div class="box y" style="width:200px"><b>4 · Leaf mask</b><small>SAM 2.1, lesion-point prompts</small></div>
+    </div>
+    <div style="display:flex;gap:12px;margin-top:14px">
+      <div class="box" style="flex:1;background:#FAFAF7"><b>Safety gates</b><small>not-a-leaf check · low-confidence warning · healthy → 0 %</small></div>
+      <div class="box" style="flex:1;background:#FAFAF7"><b>Journal store</b><small>scans saved; corrections copied to data/field_tomato/</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="d n" id="method_n" style="width:760px">
+  <div class="row" style="justify-content:space-between;align-items:stretch">
+    <div class="box" style="width:210px"><span class="tag">Data</span><b>Four datasets</b><small>PlantVillage (lab, 18,160) · PlantDoc · CCMT · PlantSeg (field)</small></div>
+    <div class="arrow" style="align-self:center"></div>
+    <div class="box" style="width:210px"><span class="tag">Clean</span><b>Leak-free splits</b><small>near-duplicate removal; val for choices; test scored once</small></div>
+    <div class="arrow" style="align-self:center"></div>
+    <div class="box b" style="width:210px"><span class="tag" style="background:var(--blue)">Deploy</span><b>Web application</b><small>FastAPI + React; advice; journal & feedback</small></div>
+  </div>
+  <div style="display:flex;justify-content:center"><div class="varrow" style="margin:0 0 0 0"></div></div>
+  <div class="row" style="justify-content:space-between;align-items:stretch">
+    <div class="box g" style="width:236px"><span class="tag">Task 1–2</span><b>Disease classification</b><small>MobileNetV2 → field fine-tuning → balanced S1 → DINOv2-S & ConvNeXt-T → ensemble</small></div>
+    <div class="box r" style="width:236px"><span class="tag" style="background:var(--accent)">Task 3</span><b>Lesion segmentation</b><small>colour rules → pseudo U-Net → basic U-Net → ResNet34 U-Net (+ healthy)</small></div>
+    <div class="box y" style="width:236px"><span class="tag" style="background:var(--gold)">Task 4</span><b>Severity estimation</b><small>SAM 2 leaf + U-Net lesion → % area → 5 classes</small></div>
+  </div>
+  <div style="display:flex;justify-content:center"><div class="varrow"></div></div>
+  <div class="box" style="width:420px;margin:0 auto;text-align:center"><span class="tag">Evaluate</span><b>Held-out field tests</b><small>accuracy, macro-F1, Dice, IoU, MAE, class agreement</small></div>
+</div>
+
+<div class="d n" id="severity_n" style="width:760px">
+  <div class="row" style="justify-content:space-between">
+    <div><img class="st" style="width:150px;height:150px" src="../assets/stages/septoria_leaf_spot_0photo.png"><div class="cap"><b>Input photo</b>Septoria (87 %)</div></div>
+    <div class="arrow" style="width:24px"></div>
+    <div><img class="st" style="width:150px;height:150px" src="../assets/stages/septoria_leaf_spot_1lesion.png"><div class="cap"><b>Lesion mask</b>ResNet34 U-Net</div></div>
+    <div class="arrow" style="width:24px"></div>
+    <div><img class="st" style="width:150px;height:150px" src="../assets/stages/septoria_leaf_spot_2leaf.png"><div class="cap"><b>Leaf mask</b>SAM 2.1</div></div>
+    <div class="arrow" style="width:24px"></div>
+    <div><img class="st" style="width:150px;height:150px" src="../assets/stages/septoria_leaf_spot_3overlay.png"><div class="cap"><b>Damage map</b>leaf + lesions</div></div>
+  </div>
+  <div class="box b" style="margin:14px auto 0;width:560px;display:flex;align-items:center;justify-content:space-around;padding:12px">
+    <div style="font-family:Georgia,serif;font-size:17px">Severity = <span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.2"><span style="display:block;border-bottom:1.5px solid var(--ink);padding:0 4px">lesion pixels</span><span style="display:block">leaf pixels</span></span> × 100</div>
+    <div style="text-align:center"><div style="font-family:Georgia,serif;font-size:34px;color:var(--accent)">65.0 %</div><div class="tag" style="background:var(--accent)">Severe (≥ 50 %)</div></div>
+  </div>
+</div>
+
+<div class="d n" id="ensemble_n" style="width:760px">
+  <div class="row" style="justify-content:space-between">
+    <div><img class="st" style="width:120px;height:120px" src="../assets/stages/late_blight_0photo.png"><div class="cap"><b>224 × 224</b>RGB input</div></div>
+    <div class="arrow"></div>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <div class="box g" style="width:230px"><b>DINOv2-S (ViT, 22 M)</b><small>self-supervised, 142 M images</small></div>
+      <div class="box g" style="width:230px"><b>ConvNeXt-T (CNN, 28 M)</b><small>ImageNet-22k pre-training</small></div>
+    </div>
+    <div class="arrow"></div>
+    <div class="box y" style="width:96px;text-align:center"><b>Average</b><small>½ + ½</small></div>
+    <div class="arrow"></div>
+    <div class="box r" style="width:168px"><b>Late blight · 93 %</b><small>runner-ups kept for advice</small></div>
+  </div>
+</div>
+
+<script>
+const P = new URLSearchParams(location.search); if (P.get('theme')==='poster') document.body.classList.add('poster');
+// gantt rows: [label, start week (0-19), end week, state]
+const rows = [
+ ["Problem study, literature, project outline",0,3,"d"],
+ ["M1 · MobileNetV2 classifier, PlantDoc cross-test",3,5,"d"],
+ ["M2 · fine-tuning, colour-rule severity, pseudo U-Net",5,7,"d"],
+ ["Mid-semester review",7,7,"m"],
+ ["M3 · field data (CCMT), domain comparison E3–E5",8,12,"d"],
+ ["Web app v1 + data pipeline",9,11,"d"],
+ ["Field programme · S1, DINOv2, ConvNeXt, ensembles",12,15,"d"],
+ ["Task 3 · PlantSeg lesion U-Nets",14,15,"d"],
+ ["Task 4 · SAM 2 severity, healthy-leaf fix, web app v2",15,16,"d"],
+ ["Report, poster, presentation",15,17,"p"],
+ ["Final evaluation",17,17,"m"],
+];
+const gb=document.getElementById('gb');
+rows.forEach(([l,s,e,t])=>{const tr=document.createElement('tr');tr.innerHTML=`<td style="padding-right:10px">${l}</td>`;
+ for(let w=0;w<20;w++){const td=document.createElement('td');
+  if(w>=s&&w<=e){ if(t==='m'){td.innerHTML='<span class="ms"></span>';td.style.textAlign='center'} else {const d=document.createElement('div');d.className='bar';if(t==='p')d.style.background='var(--gold)';
+   d.style.borderRadius=(w===s?'5px ':'0 ')+(w===e?'5px 5px ':'0 0 ')+(w===s?'5px':'0');d.style.marginLeft=w===s?'2px':'0';d.style.marginRight=w===e?'2px':'0';td.appendChild(d);} }
+  tr.appendChild(td);} gb.appendChild(tr);});
+// U-Net drawing
+const css=getComputedStyle(document.body);const C=n=>css.getPropertyValue(n).trim();
+const g=document.getElementById('enc');let s='';
+const enc=[["Input",3,"384²"],["Stem",64,"192²"],["ResNet L1",64,"96²"],["L2",128,"48²"],["L3",256,"24²"],["L4 (bottleneck)",512,"12²"]];
+const xs=[20,110,190,265,335,400]; const hs=[220,190,160,128,96,70];
+enc.forEach(([n,c,r],i)=>{const h=hs[i],x=xs[i],y=165-h/2;const w=i===0?18:22+i*3;
+ s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${i===0?'#ddd':C('--soft')}" stroke="${C('--main')}" stroke-width="1.3"/>`;
+ s+=`<text x="${x+w/2}" y="${y+h+16}" text-anchor="middle" font-size="11">${n}</text><text x="${x+w/2}" y="${y+h+30}" text-anchor="middle" font-size="10" fill="#666">${c} · ${r}</text>`;
+ if(i<5) s+=`<line x1="${x+w+3}" y1="165" x2="${xs[i+1]-4}" y2="165" stroke="#1D221E" stroke-width="1.3" marker-end="url(#ah)"/>`;});
+const dec=[["Up 4",256,"24²"],["Up 3",128,"48²"],["Up 2",64,"96²"],["Up 1",32,"192²"],["Head",16,"384²"]];
+const dx=[490,560,630,705,785]; const dh=[96,128,160,190,220];
+dec.forEach(([n,c,r],i)=>{const h=dh[i],x=dx[i],y=165-h/2,w=30-i*2;
+ s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${C('--accsoft')}" stroke="${C('--accent')}" stroke-width="1.3"/>`;
+ s+=`<text x="${x+w/2}" y="${y+h+16}" text-anchor="middle" font-size="11">${n}</text><text x="${x+w/2}" y="${y+h+30}" text-anchor="middle" font-size="10" fill="#666">${c} · ${r}</text>`;
+ const px = i===0? 431 : dx[i-1]+30-(i-1)*2+3; s+=`<line x1="${px}" y1="165" x2="${x-4}" y2="165" stroke="#1D221E" stroke-width="1.3" marker-end="url(#ah)"/>`;
+ const ei=4-i; const ex=xs[ei]+22+ei*3, ey=165-hs[ei]/2+14;  // skip connection
+ s+=`<path d="M${ex} ${ey} C ${ex+40} ${ey-30}, ${x-40} ${ey-30}, ${x+w/2} ${165-h/2-1}" fill="none" stroke="${C('--gold')}" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#ah)"/>`;});
+s+=`<rect x="850" y="135" width="60" height="60" rx="4" fill="#111"/><circle cx="868" cy="155" r="6" fill="#fff"/><circle cx="890" cy="172" r="9" fill="#fff"/><text x="880" y="215" text-anchor="middle" font-size="11">lesion</text><text x="880" y="229" text-anchor="middle" font-size="11">probability</text>`;
+s+=`<line x1="817" y1="165" x2="846" y2="165" stroke="#1D221E" stroke-width="1.3" marker-end="url(#ah)"/>`;
+s+=`<text x="210" y="343" text-anchor="middle" fill="${C('--main')}" font-weight="600">Encoder — ResNet34 pre-trained on ImageNet</text><text x="650" y="343" text-anchor="middle" fill="${C('--accent')}" font-weight="600">Decoder — upsampling + skip connections</text>`;
+s+=`<text x="460" y="22" text-anchor="middle" fill="${C('--gold')}" font-size="11.5">- - - skip connections carry fine detail (small spots) to the decoder</text>`;
+g.innerHTML=s;
+</script>
+</body></html>

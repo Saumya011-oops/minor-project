@@ -1,0 +1,129 @@
+{
+  "source_url": "https://data.mendeley.com/datasets/bwh3zbpkpv/1",
+  "local_dir": "data/ccmt_tomato",
+  "raw_counts": {
+    "healthy": 466,
+    "leaf blight": 1288,
+    "leaf curl": 511,
+    "septoria leaf spot": 2743,
+    "verticulium wilt": 772
+  },
+  "raw_total": 5780,
+  "unreadable": [
+    "healthy/healthy442_.jpg: broken data stream when reading image file",
+    "healthy/healthy443_.jpg: Truncated File Read",
+    "healthy/healthy76_.jpg: broken data stream when reading image file",
+    "healthy/healthy77_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/healthy/healthy77_.jpg'",
+    "leaf blight/leaf blight1232_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1232_.jpg'",
+    "leaf blight/leaf blight386_.jpg: broken data stream when reading image file",
+    "leaf blight/leaf blight470_.jpg: broken data stream when reading image file",
+    "leaf blight/leaf blight471_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight471_.jpg'",
+    "leaf blight/leaf blight558_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight558_.jpg'",
+    "leaf blight/leaf blight644_.jpg: broken data stream when reading image file",
+    "leaf blight/leaf blight645_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight645_.jpg'",
+    "leaf blight/leaf blight72_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight72_.jpg'",
+    "leaf blight/leaf blight813_.jpg: broken data stream when reading image file",
+    "leaf blight/leaf blight814_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight814_.jpg'",
+    "leaf blight/leaf blight8_.jpg: broken data stream when reading image file",
+    "leaf blight/leaf blight997_.jpg: broken data stream when reading image file",
+    "leaf blight/leaf blight998_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight998_.jpg'",
+    "leaf curl/leaf curl186_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf curl/leaf curl186_.jpg'",
+    "leaf curl/leaf curl270_.jpg: broken data stream when reading image file",
+    "leaf curl/leaf curl271_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf curl/leaf curl271_.jpg'",
+    "leaf curl/leaf curl353_.jpg: broken data stream when reading image file",
+    "leaf curl/leaf curl354_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf curl/leaf curl354_.jpg'",
+    "leaf curl/leaf curl439_.jpg: broken data stream when reading image file",
+    "leaf curl/leaf curl43_.jpg: cannot identify image file '/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf curl/leaf curl43_.jpg'",
+    "verticulium wilt/verticulium wilt403_.jpg: broken data stream when reading image file"
+  ],
+  "exact_duplicate_extra_copies": 454,
+  "near_duplicate_pairs": 977,
+  "cross_class_duplicate_pairs": 90,
+  "cross_class_examples": [
+    [
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/healthy/healthy170_.jpg",
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/verticulium wilt/verticulium wilt206_.jpg"
+    ],
+    [
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1261_.jpg",
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot2145_-siyy6X.jpg"
+    ],
+    [
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1261_.jpg",
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot2145_.jpg"
+    ],
+    [
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1262_.jpg",
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot2093_-S4BiMP.jpg"
+    ],
+    [
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1262_.jpg",
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot2093_.jpg"
+    ],
+    [
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1264_.jpg",
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf curl/leaf curl483_.jpg"
+    ],
+    [
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1276_.jpg",
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot2038_-s2Z5hR.jpg"
+    ],
+    [
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1276_.jpg",
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot2038_.jpg"
+    ],
+    [
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1277_.jpg",
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot2038_-s2Z5hR.jpg"
+    ],
+    [
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1277_.jpg",
+      "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot2038_.jpg"
+    ]
+  ],
+  "images_dropped_ambiguous": 116,
+  "unique_groups": 5082,
+  "train_counts": {
+    "healthy": 313,
+    "leaf blight": 865,
+    "leaf curl": 322,
+    "septoria leaf spot": 1545,
+    "verticulium wilt": 500
+  },
+  "test_counts": {
+    "healthy": 134,
+    "leaf blight": 376,
+    "leaf curl": 132,
+    "septoria leaf spot": 652,
+    "verticulium wilt": 207
+  },
+  "top_image_sizes": [
+    [
+      "400x400",
+      5780
+    ]
+  ],
+  "mapping": {
+    "healthy": [
+      "Tomato___healthy"
+    ],
+    "septoria leaf spot": [
+      "Tomato___Septoria_leaf_spot"
+    ],
+    "leaf curl": [
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus"
+    ],
+    "leaf blight": [
+      "Tomato___Early_blight",
+      "Tomato___Late_blight"
+    ],
+    "verticulium wilt": null
+  },
+  "mapping_notes": {
+    "healthy": "exact",
+    "septoria leaf spot": "exact",
+    "leaf curl": "reliable: tomato leaf curl in West Africa is the begomovirus (TYLCV) complex = PlantVillage Yellow_Leaf_Curl_Virus",
+    "leaf blight": "partial: CCMT does not distinguish early vs late blight -> grouped label {Early_blight, Late_blight}",
+    "verticulium wilt": "no PlantVillage counterpart -> excluded (kept on disk, reported in counts)"
+  }
+}

@@ -1,0 +1,162 @@
+{
+ "unet": "resnet34_hneg",
+ "plantseg_test": {
+  "n": 133,
+  "mae": 16.231879699248122,
+  "median_ae": 8.170000000000002,
+  "pearson_r": 0.5512130671371551,
+  "class_exact": 0.5864661654135338,
+  "class_within1": 0.9022556390977443,
+  "mean_pred": 40.608496240601504,
+  "mean_ref": 43.59947368421052,
+  "class_confusion_ref_rows_pred_cols": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    9,
+    2,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    23,
+    6,
+    2
+   ],
+   [
+    0,
+    3,
+    5,
+    17,
+    14
+   ],
+   [
+    1,
+    0,
+    6,
+    15,
+    29
+   ]
+  ]
+ },
+ "pv_leaf_masks": {
+  "n": 60,
+  "leaf_iou_mean": 0.8517756124986142,
+  "leaf_dice_mean": 0.8902055073414707,
+  "leaf_iou_median": 0.9428987141747434,
+  "frac_iou_ge_0.8": 0.8833333333333333,
+  "n_healthy": 5,
+  "severity_healthy_mean": 0.0,
+  "severity_diseased_mean": 16.014853024329625
+ },
+ "field_demo": [
+  {
+   "domain": "PlantDoc",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/plantdoc_tomato/Tomato leaf bacterial spot/Bacterial+Speck+-+Tomatoes.jpg",
+   "predicted_disease": "Bacterial_spot",
+   "confidence": 0.47,
+   "correct": true,
+   "severity": 41.64,
+   "raw_lesion_severity": 41.64
+  },
+  {
+   "domain": "PlantDoc",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/plantdoc_tomato/Tomato Septoria leaf spot/2STEM.jpg",
+   "predicted_disease": "Septoria_leaf_spot",
+   "confidence": 0.894,
+   "correct": true,
+   "severity": 31.86,
+   "raw_lesion_severity": 31.86
+  },
+  {
+   "domain": "PlantDoc",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/plantdoc_tomato/Tomato leaf mosaic virus/tomato-leaf-herbicide-damage.jpg",
+   "predicted_disease": "Tomato_Yellow_Leaf_Curl_Virus",
+   "confidence": 0.612,
+   "correct": false,
+   "severity": 68.18,
+   "raw_lesion_severity": 68.18
+  },
+  {
+   "domain": "PlantDoc",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/plantdoc_tomato/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg",
+   "predicted_disease": "Tomato_mosaic_virus",
+   "confidence": 0.464,
+   "correct": false,
+   "severity": 36.3,
+   "raw_lesion_severity": 36.3
+  },
+  {
+   "domain": "CCMT",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot813_.jpg",
+   "predicted_disease": "Septoria_leaf_spot",
+   "confidence": 0.877,
+   "correct": true,
+   "severity": 45.72,
+   "raw_lesion_severity": 45.72
+  },
+  {
+   "domain": "CCMT",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot940_.jpg",
+   "predicted_disease": "Septoria_leaf_spot",
+   "confidence": 0.785,
+   "correct": true,
+   "severity": 69.05,
+   "raw_lesion_severity": 69.05
+  },
+  {
+   "domain": "CCMT",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/leaf blight/leaf blight1028_.jpg",
+   "predicted_disease": "Septoria_leaf_spot",
+   "confidence": 0.569,
+   "correct": false,
+   "severity": 71.62,
+   "raw_lesion_severity": 71.62
+  },
+  {
+   "domain": "CCMT",
+   "path": "/Users/saumyathacker/Desktop/minor-project/data/ccmt_tomato/septoria leaf spot/septoria leaf spot1111_.jpg",
+   "predicted_disease": "Septoria_leaf_spot",
+   "confidence": 0.884,
+   "correct": true,
+   "severity": 26.41,
+   "raw_lesion_severity": 26.41
+  }
+ ],
+ "healthy": {
+  "field TEST healthy (PlantDoc+CCMT)": {
+   "n": 159,
+   "mean_severity": 3.3996641869224127,
+   "median_severity": 0.0,
+   "frac_class0": 0.9056603773584906,
+   "frac_below10": 0.9308176100628931
+  },
+  "PlantVillage healthy (held out)": {
+   "n": 60,
+   "mean_severity": 0.0,
+   "median_severity": 0.0,
+   "frac_class0": 1.0,
+   "frac_below10": 1.0
+  }
+ },
+ "settings": {
+  "sam": "facebook/sam2.1-hiera-small",
+  "lesion_thr": 0.45,
+  "max_side": 1024,
+  "classes": [
+   "0 (<1%)",
+   "1 (1-10%)",
+   "2 (10-25%)",
+   "3 (25-50%)",
+   "4 (>50%)"
+  ]
+ }
+}

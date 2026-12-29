@@ -1,0 +1,168 @@
+[s4_convnext_tiny] device=mps train={'PV': 14528, 'PlantDoc': 383, 'CCMT': 2588, 'PlantSeg': 454} unreadable_dropped=0
+[s4_convnext_tiny] ep 1 step 50/6400 loss 2.2632 acc 0.1781 2.19s/step
+[s4_convnext_tiny] ep 1 step 100/6400 loss 2.0506 acc 0.2866 2.17s/step
+[s4_convnext_tiny] ep 1 step 150/6400 loss 1.9065 acc 0.3617 2.25s/step
+[s4_convnext_tiny] ep 1 step 200/6400 loss 1.7782 acc 0.4203 2.23s/step
+[s4_convnext_tiny] ep 1 step 250/6400 loss 1.6692 acc 0.4711 2.23s/step
+[s4_convnext_tiny] ep 1 step 300/6400 loss 1.5911 acc 0.5090 2.22s/step
+[s4_convnext_tiny] ep 1 step 350/6400 loss 1.5220 acc 0.5419 2.21s/step
+[s4_convnext_tiny] ep 1 step 400/6400 loss 1.4630 acc 0.5703 2.23s/step
+[s4_convnext_tiny] EPOCH 1 {"epoch": 1, "train_loss": 1.4630097813904286, "train_set_acc": 0.5703125, "val_acc_mean": 0.6969186334271127, "val_f1_mean": 0.7027496163392547, "val_acc_pooled": 0.7021996615905245, "sec": 928.3850519657135}
+[s4_convnext_tiny] ep 2 step 450/6400 loss 0.9992 acc 0.7800 2.26s/step
+[s4_convnext_tiny] ep 2 step 500/6400 loss 1.0048 acc 0.7753 2.35s/step
+[s4_convnext_tiny] ep 2 step 550/6400 loss 0.9942 acc 0.7852 2.32s/step
+[s4_convnext_tiny] ep 2 step 600/6400 loss 0.9725 acc 0.7937 2.28s/step
+[s4_convnext_tiny] ep 2 step 650/6400 loss 0.9567 acc 0.7985 2.25s/step
+[s4_convnext_tiny] ep 2 step 700/6400 loss 0.9421 acc 0.8047 2.25s/step
+[s4_convnext_tiny] ep 2 step 750/6400 loss 0.9346 acc 0.8082 2.37s/step
+[s4_convnext_tiny] ep 2 step 800/6400 loss 0.9235 acc 0.8133 2.45s/step
+[s4_convnext_tiny] EPOCH 2 {"epoch": 2, "train_loss": 0.923512374907732, "train_set_acc": 0.81328125, "val_acc_mean": 0.7187226477024069, "val_f1_mean": 0.7096570476875037, "val_acc_pooled": 0.7309644670050761, "sec": 1018.143609046936}
+[s4_convnext_tiny] ep 3 step 850/6400 loss 0.8390 acc 0.8512 3.16s/step
+[s4_convnext_tiny] ep 3 step 900/6400 loss 0.8368 acc 0.8550 3.21s/step
+[s4_convnext_tiny] ep 3 step 950/6400 loss 0.8217 acc 0.8635 2.91s/step
+[s4_convnext_tiny] ep 3 step 1000/6400 loss 0.8132 acc 0.8680 2.71s/step
+[s4_convnext_tiny] ep 3 step 1050/6400 loss 0.8068 acc 0.8712 2.60s/step
+[s4_convnext_tiny] ep 3 step 1100/6400 loss 0.8063 acc 0.8722 2.54s/step
+[s4_convnext_tiny] ep 3 step 1150/6400 loss 0.8036 acc 0.8728 2.53s/step
+[s4_convnext_tiny] ep 3 step 1200/6400 loss 0.7986 acc 0.8747 2.49s/step
+[s4_convnext_tiny] EPOCH 3 {"epoch": 3, "train_loss": 0.798592920601368, "train_set_acc": 0.8746875, "val_acc_mean": 0.7722817026154006, "val_f1_mean": 0.7491261501210201, "val_acc_pooled": 0.7648054145516074, "sec": 1027.6969878673553}
+[s4_convnext_tiny] ep 4 step 1250/6400 loss 0.7466 acc 0.8956 1.97s/step
+[s4_convnext_tiny] ep 4 step 1300/6400 loss 0.7515 acc 0.8919 2.30s/step
+[s4_convnext_tiny] ep 4 step 1350/6400 loss 0.7627 acc 0.8856 2.25s/step
+[s4_convnext_tiny] ep 4 step 1400/6400 loss 0.7576 acc 0.8872 2.24s/step
+[s4_convnext_tiny] ep 4 step 1450/6400 loss 0.7549 acc 0.8890 2.23s/step
+[s4_convnext_tiny] ep 4 step 1500/6400 loss 0.7525 acc 0.8905 2.27s/step
+[s4_convnext_tiny] ep 4 step 1550/6400 loss 0.7480 acc 0.8929 2.26s/step
+[s4_convnext_tiny] ep 4 step 1600/6400 loss 0.7458 acc 0.8946 2.24s/step
+[s4_convnext_tiny] EPOCH 4 {"epoch": 4, "train_loss": 0.7457707296311855, "train_set_acc": 0.894609375, "val_acc_mean": 0.7582180629363343, "val_f1_mean": 0.7376106026405512, "val_acc_pooled": 0.7529610829103215, "sec": 926.9747447967529}
+[s4_convnext_tiny] ep 5 step 1650/6400 loss 0.7098 acc 0.9125 1.96s/step
+[s4_convnext_tiny] ep 5 step 1700/6400 loss 0.7165 acc 0.9113 2.13s/step
+[s4_convnext_tiny] ep 5 step 1750/6400 loss 0.7093 acc 0.9167 2.29s/step
+[s4_convnext_tiny] ep 5 step 1800/6400 loss 0.7116 acc 0.9148 2.32s/step
+[s4_convnext_tiny] ep 5 step 1850/6400 loss 0.7133 acc 0.9129 2.31s/step
+[s4_convnext_tiny] ep 5 step 1900/6400 loss 0.7101 acc 0.9136 2.30s/step
+[s4_convnext_tiny] ep 5 step 1950/6400 loss 0.7084 acc 0.9141 2.31s/step
+[s4_convnext_tiny] ep 5 step 2000/6400 loss 0.7058 acc 0.9152 2.29s/step
+[s4_convnext_tiny] EPOCH 5 {"epoch": 5, "train_loss": 0.7057510371506214, "train_set_acc": 0.915234375, "val_acc_mean": 0.7627162134000208, "val_f1_mean": 0.7496464193448262, "val_acc_pooled": 0.7800338409475466, "sec": 950.3255562782288}
+[s4_convnext_tiny] ep 6 step 2050/6400 loss 0.6888 acc 0.9263 2.21s/step
+[s4_convnext_tiny] ep 6 step 2100/6400 loss 0.6852 acc 0.9237 2.26s/step
+[s4_convnext_tiny] ep 6 step 2150/6400 loss 0.6821 acc 0.9252 2.28s/step
+[s4_convnext_tiny] ep 6 step 2200/6400 loss 0.6823 acc 0.9241 2.30s/step
+[s4_convnext_tiny] ep 6 step 2250/6400 loss 0.6840 acc 0.9229 2.27s/step
+[s4_convnext_tiny] ep 6 step 2300/6400 loss 0.6808 acc 0.9228 2.27s/step
+[s4_convnext_tiny] ep 6 step 2350/6400 loss 0.6777 acc 0.9247 2.25s/step
+[s4_convnext_tiny] ep 6 step 2400/6400 loss 0.6750 acc 0.9259 2.26s/step
+[s4_convnext_tiny] EPOCH 6 {"epoch": 6, "train_loss": 0.6749893923103809, "train_set_acc": 0.9259375, "val_acc_mean": 0.7629382880066687, "val_f1_mean": 0.7457658182829924, "val_acc_pooled": 0.7732656514382402, "sec": 936.5883510112762}
+[s4_convnext_tiny] ep 7 step 2450/6400 loss 0.6572 acc 0.9394 2.01s/step
+[s4_convnext_tiny] ep 7 step 2500/6400 loss 0.6533 acc 0.9409 2.04s/step
+[s4_convnext_tiny] ep 7 step 2550/6400 loss 0.6501 acc 0.9437 2.07s/step
+[s4_convnext_tiny] ep 7 step 2600/6400 loss 0.6524 acc 0.9397 2.08s/step
+[s4_convnext_tiny] ep 7 step 2650/6400 loss 0.6507 acc 0.9401 2.07s/step
+[s4_convnext_tiny] ep 7 step 2700/6400 loss 0.6506 acc 0.9397 2.06s/step
+[s4_convnext_tiny] ep 7 step 2750/6400 loss 0.6500 acc 0.9401 2.12s/step
+[s4_convnext_tiny] ep 7 step 2800/6400 loss 0.6512 acc 0.9395 2.11s/step
+[s4_convnext_tiny] EPOCH 7 {"epoch": 7, "train_loss": 0.651166550964117, "train_set_acc": 0.939453125, "val_acc_mean": 0.7923778264040845, "val_f1_mean": 0.7804165189636096, "val_acc_pooled": 0.8155668358714044, "sec": 876.7510869503021}
+[s4_convnext_tiny] ep 8 step 2850/6400 loss 0.6370 acc 0.9450 1.96s/step
+[s4_convnext_tiny] ep 8 step 2900/6400 loss 0.6366 acc 0.9450 1.97s/step
+[s4_convnext_tiny] ep 8 step 2950/6400 loss 0.6328 acc 0.9448 2.26s/step
+[s4_convnext_tiny] ep 8 step 3000/6400 loss 0.6321 acc 0.9431 2.21s/step
+[s4_convnext_tiny] ep 8 step 3050/6400 loss 0.6330 acc 0.9427 2.23s/step
+[s4_convnext_tiny] ep 8 step 3100/6400 loss 0.6336 acc 0.9427 2.21s/step
+[s4_convnext_tiny] ep 8 step 3150/6400 loss 0.6352 acc 0.9424 2.18s/step
+[s4_convnext_tiny] ep 8 step 3200/6400 loss 0.6344 acc 0.9432 2.15s/step
+[s4_convnext_tiny] EPOCH 8 {"epoch": 8, "train_loss": 0.6344220967590809, "train_set_acc": 0.943203125, "val_acc_mean": 0.7757235333958529, "val_f1_mean": 0.7633617105151197, "val_acc_pooled": 0.7935702199661591, "sec": 894.2838950157166}
+[s4_convnext_tiny] ep 9 step 3250/6400 loss 0.6264 acc 0.9513 2.05s/step
+[s4_convnext_tiny] ep 9 step 3300/6400 loss 0.6236 acc 0.9487 2.09s/step
+[s4_convnext_tiny] ep 9 step 3350/6400 loss 0.6225 acc 0.9490 2.10s/step
+[s4_convnext_tiny] ep 9 step 3400/6400 loss 0.6235 acc 0.9475 2.11s/step
+[s4_convnext_tiny] ep 9 step 3450/6400 loss 0.6273 acc 0.9450 2.13s/step
+[s4_convnext_tiny] ep 9 step 3500/6400 loss 0.6253 acc 0.9455 2.16s/step
+[s4_convnext_tiny] ep 9 step 3550/6400 loss 0.6259 acc 0.9463 2.18s/step
+[s4_convnext_tiny] ep 9 step 3600/6400 loss 0.6220 acc 0.9480 2.33s/step
+[s4_convnext_tiny] EPOCH 9 {"epoch": 9, "train_loss": 0.6219871328771114, "train_set_acc": 0.948046875, "val_acc_mean": 0.8099689356048766, "val_f1_mean": 0.7900453912650495, "val_acc_pooled": 0.8324873096446701, "sec": 970.6680240631104}
+[s4_convnext_tiny] ep 10 step 3650/6400 loss 0.6069 acc 0.9581 2.72s/step
+[s4_convnext_tiny] ep 10 step 3700/6400 loss 0.6007 acc 0.9594 2.47s/step
+[s4_convnext_tiny] ep 10 step 3750/6400 loss 0.6086 acc 0.9550 2.39s/step
+[s4_convnext_tiny] ep 10 step 3800/6400 loss 0.6070 acc 0.9559 2.37s/step
+[s4_convnext_tiny] ep 10 step 3850/6400 loss 0.6045 acc 0.9574 2.41s/step
+[s4_convnext_tiny] ep 10 step 3900/6400 loss 0.6017 acc 0.9584 2.56s/step
+[s4_convnext_tiny] ep 10 step 3950/6400 loss 0.6016 acc 0.9579 2.67s/step
+[s4_convnext_tiny] ep 10 step 4000/6400 loss 0.6004 acc 0.9582 2.73s/step
+[s4_convnext_tiny] EPOCH 10 {"epoch": 10, "train_loss": 0.6003727658092975, "train_set_acc": 0.958203125, "val_acc_mean": 0.8003842346566635, "val_f1_mean": 0.7802660009614485, "val_acc_pooled": 0.8206429780033841, "sec": 1128.9177479743958}
+[s4_convnext_tiny] ep 11 step 4050/6400 loss 0.5907 acc 0.9613 3.17s/step
+[s4_convnext_tiny] ep 11 step 4100/6400 loss 0.5941 acc 0.9591 3.33s/step
+[s4_convnext_tiny] ep 11 step 4150/6400 loss 0.5942 acc 0.9600 3.50s/step
+[s4_convnext_tiny] ep 11 step 4200/6400 loss 0.5923 acc 0.9608 3.60s/step
+[s4_convnext_tiny] ep 11 step 4250/6400 loss 0.5970 acc 0.9589 3.56s/step
+[s4_convnext_tiny] ep 11 step 4300/6400 loss 0.5943 acc 0.9600 3.35s/step
+[s4_convnext_tiny] ep 11 step 4350/6400 loss 0.5946 acc 0.9601 3.18s/step
+[s4_convnext_tiny] ep 11 step 4400/6400 loss 0.5948 acc 0.9604 3.05s/step
+[s4_convnext_tiny] EPOCH 11 {"epoch": 11, "train_loss": 0.5948498313128948, "train_set_acc": 0.960390625, "val_acc_mean": 0.8071539283109305, "val_f1_mean": 0.7941429181387419, "val_acc_pooled": 0.8155668358714044, "sec": 1252.2285778522491}
+[s4_convnext_tiny] ep 12 step 4450/6400 loss 0.5982 acc 0.9644 1.90s/step
+[s4_convnext_tiny] ep 12 step 4500/6400 loss 0.5950 acc 0.9625 2.02s/step
+[s4_convnext_tiny] ep 12 step 4550/6400 loss 0.5911 acc 0.9640 2.04s/step
+[s4_convnext_tiny] ep 12 step 4600/6400 loss 0.5890 acc 0.9648 2.05s/step
+[s4_convnext_tiny] ep 12 step 4650/6400 loss 0.5868 acc 0.9651 2.14s/step
+[s4_convnext_tiny] ep 12 step 4700/6400 loss 0.5861 acc 0.9651 2.13s/step
+[s4_convnext_tiny] ep 12 step 4750/6400 loss 0.5856 acc 0.9654 2.13s/step
+[s4_convnext_tiny] ep 12 step 4800/6400 loss 0.5833 acc 0.9664 2.10s/step
+[s4_convnext_tiny] EPOCH 12 {"epoch": 12, "train_loss": 0.5833195506036282, "train_set_acc": 0.96640625, "val_acc_mean": 0.8257743305199541, "val_f1_mean": 0.8118965545236012, "val_acc_pooled": 0.8494077834179357, "sec": 871.1004538536072}
+[s4_convnext_tiny] ep 13 step 4850/6400 loss 0.5740 acc 0.9719 1.93s/step
+[s4_convnext_tiny] ep 13 step 4900/6400 loss 0.5763 acc 0.9691 1.90s/step
+[s4_convnext_tiny] ep 13 step 4950/6400 loss 0.5738 acc 0.9704 1.97s/step
+[s4_convnext_tiny] ep 13 step 5000/6400 loss 0.5737 acc 0.9702 1.99s/step
+[s4_convnext_tiny] ep 13 step 5050/6400 loss 0.5732 acc 0.9698 2.01s/step
+[s4_convnext_tiny] ep 13 step 5100/6400 loss 0.5744 acc 0.9693 2.04s/step
+[s4_convnext_tiny] ep 13 step 5150/6400 loss 0.5744 acc 0.9688 2.13s/step
+[s4_convnext_tiny] ep 13 step 5200/6400 loss 0.5750 acc 0.9684 2.13s/step
+[s4_convnext_tiny] EPOCH 13 {"epoch": 13, "train_loss": 0.5749517464637757, "train_set_acc": 0.9684375, "val_acc_mean": 0.8211149968740231, "val_f1_mean": 0.8060571643068289, "val_acc_pooled": 0.8375634517766497, "sec": 884.8669092655182}
+[s4_convnext_tiny] ep 14 step 5250/6400 loss 0.5799 acc 0.9712 2.16s/step
+[s4_convnext_tiny] ep 14 step 5300/6400 loss 0.5723 acc 0.9738 2.29s/step
+[s4_convnext_tiny] ep 14 step 5350/6400 loss 0.5718 acc 0.9723 2.21s/step
+[s4_convnext_tiny] ep 14 step 5400/6400 loss 0.5729 acc 0.9719 2.16s/step
+[s4_convnext_tiny] ep 14 step 5450/6400 loss 0.5713 acc 0.9721 2.14s/step
+[s4_convnext_tiny] ep 14 step 5500/6400 loss 0.5734 acc 0.9708 2.13s/step
+[s4_convnext_tiny] ep 14 step 5550/6400 loss 0.5727 acc 0.9711 2.12s/step
+[s4_convnext_tiny] ep 14 step 5600/6400 loss 0.5724 acc 0.9708 2.10s/step
+[s4_convnext_tiny] EPOCH 14 {"epoch": 14, "train_loss": 0.5724440796673298, "train_set_acc": 0.97078125, "val_acc_mean": 0.8235861467125143, "val_f1_mean": 0.8079043022233853, "val_acc_pooled": 0.8443316412859561, "sec": 872.996395111084}
+[s4_convnext_tiny] ep 15 step 5650/6400 loss 0.5826 acc 0.9600 1.90s/step
+[s4_convnext_tiny] ep 15 step 5700/6400 loss 0.5775 acc 0.9647 1.89s/step
+[s4_convnext_tiny] ep 15 step 5750/6400 loss 0.5777 acc 0.9656 1.99s/step
+[s4_convnext_tiny] ep 15 step 5800/6400 loss 0.5750 acc 0.9666 1.98s/step
+[s4_convnext_tiny] ep 15 step 5850/6400 loss 0.5730 acc 0.9679 1.98s/step
+[s4_convnext_tiny] ep 15 step 5900/6400 loss 0.5725 acc 0.9682 1.98s/step
+[s4_convnext_tiny] ep 15 step 5950/6400 loss 0.5723 acc 0.9684 2.00s/step
+[s4_convnext_tiny] ep 15 step 6000/6400 loss 0.5716 acc 0.9691 2.10s/step
+[s4_convnext_tiny] EPOCH 15 {"epoch": 15, "train_loss": 0.5715981435775757, "train_set_acc": 0.969140625, "val_acc_mean": 0.8213979629050745, "val_f1_mean": 0.8047378562510783, "val_acc_pooled": 0.8392554991539763, "sec": 872.8696880340576}
+[s4_convnext_tiny] ep 16 step 6050/6400 loss 0.5671 acc 0.9700 2.02s/step
+[s4_convnext_tiny] ep 16 step 6100/6400 loss 0.5673 acc 0.9703 2.19s/step
+[s4_convnext_tiny] ep 16 step 6150/6400 loss 0.5700 acc 0.9704 2.19s/step
+[s4_convnext_tiny] ep 16 step 6200/6400 loss 0.5665 acc 0.9728 2.15s/step
+[s4_convnext_tiny] ep 16 step 6250/6400 loss 0.5685 acc 0.9710 2.12s/step
+[s4_convnext_tiny] ep 16 step 6300/6400 loss 0.5669 acc 0.9725 2.10s/step
+[s4_convnext_tiny] ep 16 step 6350/6400 loss 0.5669 acc 0.9720 2.08s/step
+[s4_convnext_tiny] ep 16 step 6400/6400 loss 0.5663 acc 0.9723 2.07s/step
+[s4_convnext_tiny] EPOCH 16 {"epoch": 16, "train_loss": 0.5663189499080181, "train_set_acc": 0.97234375, "val_acc_mean": 0.8228567521100344, "val_f1_mean": 0.8062220256438627, "val_acc_pooled": 0.8426395939086294, "sec": 858.4845640659332}
+# Field-accuracy leaderboard (tomato)
+
+Selection on field-VAL only; FIELD-TEST scored once per model.
+Field acc = mean of PlantDoc / CCMT / PlantSeg test accuracies (domain-balanced). Pooled = accuracy over all 1,682 field test images.
+
+| Model | TTA | PV-val (lab) | FIELD acc (mean) | FIELD macro-F1 (mean) | FIELD pooled | PlantDoc | CCMT | PlantSeg | lab−field gap |
+|---|---|---|---|---|---|---|---|---|---|
+| Baseline | no | 93.5% | **28.0%** | 18.3% | 32.0% | 20.5% | 34.6% | 28.8% | 65.5 pts |
+| Baseline +TTA | yes | 94.9% | **29.0%** | 19.2% | 33.5% | 21.7% | 36.4% | 28.8% | 65.9 pts |
+| E4 | no | 92.1% | **39.6%** | 38.2% | 36.9% | 40.7% | 35.6% | 42.4% | 52.6 pts |
+| E4 +TTA | yes | 93.2% | **42.5%** | 40.5% | 39.2% | 44.5% | 37.6% | 45.6% | 50.6 pts |
+| E5 | no | 90.9% | **49.2%** | 45.7% | 56.1% | 35.7% | 60.7% | 51.2% | 41.7 pts |
+| E5 +TTA | yes | 92.5% | **50.7%** | 45.8% | 56.9% | 39.2% | 61.0% | 52.0% | 41.7 pts |
+| s1 (epoch_12) +TTA | yes | 93.1% | **62.3%** | 58.7% | 66.3% | 50.2% | 69.5% | 67.2% | 30.8 pts |
+| s2_dinov2_vits (epoch_08) +TTA | yes | 98.6% | **74.7%** | 74.8% | 78.8% | 64.6% | 81.8% | 77.6% | 23.9 pts |
+| s4_dinov2_vits (epoch_13) | no | 98.6% | **75.3%** | 74.9% | 78.8% | 64.3% | 81.7% | 80.0% | 23.3 pts |
+| ens_dino+cnx+cnxP (w=0.8/0.0/0.2) +TTA | yes | 98.7% | **75.4%** | 75.5% | 79.7% | 65.0% | 82.8% | 78.4% | 23.3 pts |
+| s4_convnext_tiny (epoch_12) | no | 99.4% | **75.4%** | 74.5% | 82.6% | 63.1% | 87.2% | 76.0% | 24.0 pts |
+| s2_convnext_tiny (epoch_08) | no | 99.0% | **75.4%** | 74.8% | 80.4% | 63.1% | 84.0% | 79.2% | 23.5 pts |
+| s3_convnext_tiny (epoch_08) +TTA | yes | 98.5% | **75.5%** | 76.0% | 81.2% | 64.6% | 85.0% | 76.8% | 23.0 pts |
+| ens_dinov2+convnext (w_cnx=0.4) +TTA | yes | 99.0% | **76.8%** | 76.9% | 80.8% | 67.7% | 83.6% | 79.2% | 22.2 pts |
+[s4_convnext_tiny] TEST s4_convnext_tiny (epoch_12): field_acc_mean=0.7543 pv_val=0.9942
+STATUS: s4_convnext_tiny complete.

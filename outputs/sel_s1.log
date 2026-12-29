@@ -1,0 +1,97 @@
+Found 18160 files belonging to 10 classes.
+Using 3632 files for validation.
+2026-11-23 22:41:20.882891: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M2
+2026-11-23 22:41:20.882931: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 8.00 GB
+2026-11-23 22:41:20.882940: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 2.67 GB
+2026-11-23 22:41:20.882963: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2026-11-23 22:41:20.882982: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+2026-11-23 22:41:22.332142: I tensorflow/core/grappler/optimizers/custom_graph_optimizer_registry.cc:117] Plugin optimizer for device_type GPU is enabled.
+2026-11-23 22:41:26.030437: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:41:26.099370: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_01.keras tta=False VAL acc_mean=0.5092 f1_mean=0.4436
+2026-11-23 22:41:41.563368: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:41:41.651631: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_01.keras tta=True VAL acc_mean=0.5048 f1_mean=0.4362
+2026-11-23 22:41:51.375542: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:41:51.434837: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_02.keras tta=False VAL acc_mean=0.5373 f1_mean=0.5316
+2026-11-23 22:42:07.167292: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:42:07.276089: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_02.keras tta=True VAL acc_mean=0.5575 f1_mean=0.5385
+2026-11-23 22:42:19.222833: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:42:19.290366: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_03.keras tta=False VAL acc_mean=0.5615 f1_mean=0.5668
+2026-11-23 22:42:35.096230: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:42:35.194319: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_03.keras tta=True VAL acc_mean=0.5529 f1_mean=0.5587
+2026-11-23 22:42:46.845230: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:42:46.909202: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_04.keras tta=False VAL acc_mean=0.5848 f1_mean=0.5561
+2026-11-23 22:43:03.562378: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:43:03.669073: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_04.keras tta=True VAL acc_mean=0.5966 f1_mean=0.5742
+2026-11-23 22:43:15.727522: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:43:15.802456: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_05.keras tta=False VAL acc_mean=0.5851 f1_mean=0.5766
+2026-11-23 22:43:33.290230: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:43:33.393411: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_05.keras tta=True VAL acc_mean=0.6100 f1_mean=0.5960
+2026-11-23 22:43:45.317849: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:43:45.386182: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_06.keras tta=False VAL acc_mean=0.6246 f1_mean=0.5895
+2026-11-23 22:44:02.687817: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:44:02.786334: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_06.keras tta=True VAL acc_mean=0.6072 f1_mean=0.5805
+2026-11-23 22:44:14.850442: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:44:14.920453: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_07.keras tta=False VAL acc_mean=0.5840 f1_mean=0.5796
+2026-11-23 22:44:31.810428: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:44:31.895244: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_07.keras tta=True VAL acc_mean=0.6055 f1_mean=0.5913
+2026-11-23 22:44:44.239412: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:44:44.305746: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_08.keras tta=False VAL acc_mean=0.6055 f1_mean=0.5895
+2026-11-23 22:45:00.690568: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:45:00.779340: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_08.keras tta=True VAL acc_mean=0.6249 f1_mean=0.6077
+2026-11-23 22:45:12.696889: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:45:12.771096: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_09.keras tta=False VAL acc_mean=0.6201 f1_mean=0.6032
+2026-11-23 22:45:29.855431: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:45:29.963008: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_09.keras tta=True VAL acc_mean=0.6527 f1_mean=0.6381
+2026-11-23 22:45:41.918242: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:45:41.985294: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_10.keras tta=False VAL acc_mean=0.6296 f1_mean=0.6210
+2026-11-23 22:45:58.307878: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:45:58.409764: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_10.keras tta=True VAL acc_mean=0.6455 f1_mean=0.6364
+2026-11-23 22:46:10.836190: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:46:10.904205: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_11.keras tta=False VAL acc_mean=0.6044 f1_mean=0.6012
+2026-11-23 22:46:27.817413: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:46:27.933128: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_11.keras tta=True VAL acc_mean=0.6440 f1_mean=0.6375
+2026-11-23 22:46:41.694216: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:46:41.772707: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_12.keras tta=False VAL acc_mean=0.6266 f1_mean=0.6216
+2026-11-23 22:46:58.440214: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:46:58.533124: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+[sel] s1 epoch_12.keras tta=True VAL acc_mean=0.6683 f1_mean=0.6588
+[sel] BEST {'ckpt': 'epoch_12.keras', 'tta': True, 'n': 591, 'field_acc_mean': 0.6683032458059811, 'field_f1_mean': 0.6587852736149432, 'field_acc_pooled': 0.6971235194585449}
+2026-11-23 22:47:20.638943: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:47:20.752734: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:48:14.234865: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:48:14.251625: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:48:14.252299: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:48:14.254467: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:48:15.184079: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+2026-11-23 22:48:15.236299: W tensorflow/core/lib/png/png_io.cc:89] PNG warning: iCCP: known incorrect sRGB profile
+# Field-accuracy leaderboard (tomato)
+
+Selection on field-VAL only; FIELD-TEST scored once per model.
+Field acc = mean of PlantDoc / CCMT / PlantSeg test accuracies (domain-balanced). Pooled = accuracy over all 1,682 field test images.
+
+| Model | TTA | PV-val (lab) | FIELD acc (mean) | FIELD macro-F1 (mean) | FIELD pooled | PlantDoc | CCMT | PlantSeg | lab−field gap |
+|---|---|---|---|---|---|---|---|---|---|
+| s1 (epoch_12) +TTA | yes | 93.1% | **62.3%** | 58.7% | 66.3% | 50.2% | 69.5% | 67.2% | 30.8 pts |

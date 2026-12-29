@@ -1,0 +1,68 @@
+{
+  "plantvillage": {
+    "exists": true,
+    "per_class": {
+      "Tomato___Bacterial_spot": 2127,
+      "Tomato___Early_blight": 1000,
+      "Tomato___Late_blight": 1909,
+      "Tomato___Leaf_Mold": 952,
+      "Tomato___Septoria_leaf_spot": 1771,
+      "Tomato___Spider_mites Two-spotted_spider_mite": 1676,
+      "Tomato___Target_Spot": 1404,
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 5357,
+      "Tomato___Tomato_mosaic_virus": 373,
+      "Tomato___healthy": 1591
+    },
+    "corrupt": [],
+    "small": [],
+    "files": 18160,
+    "imbalance_ratio": 14.36,
+    "duplicate_groups": 14
+  },
+  "plantdoc": {
+    "exists": true,
+    "per_class": {
+      "Tomato Early blight leaf": 88,
+      "Tomato Septoria leaf spot": 150,
+      "Tomato leaf": 63,
+      "Tomato leaf bacterial spot": 110,
+      "Tomato leaf late blight": 111,
+      "Tomato leaf mosaic virus": 54,
+      "Tomato leaf yellow virus": 75,
+      "Tomato mold leaf": 91,
+      "Tomato two spotted spider mites leaf": 2
+    },
+    "corrupt": [],
+    "small": [],
+    "files": 744,
+    "imbalance_ratio": 75.0
+  },
+  "leafseg": {
+    "exists": true,
+    "per_class": {
+      "Tomato___Bacterial_spot": 186,
+      "Tomato___Early_blight": 173,
+      "Tomato___Late_blight": 185,
+      "Tomato___Leaf_Mold": 175,
+      "Tomato___Septoria_leaf_spot": 210,
+      "Tomato___Spider_mites Two-spotted_spider_mite": 121,
+      "Tomato___Target_Spot": 120,
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 161,
+      "Tomato___Tomato_mosaic_virus": 150,
+      "Tomato___healthy": 158
+    },
+    "corrupt": [],
+    "small": [],
+    "files": 1639,
+    "imbalance_ratio": 1.75
+  },
+  "field_own": {
+    "exists": false,
+    "per_class": {},
+    "corrupt": [],
+    "small": [],
+    "files": 0,
+    "imbalance_ratio": null
+  },
+  "plantdoc_split_leakage": 1
+}

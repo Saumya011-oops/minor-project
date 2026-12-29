@@ -1,0 +1,11 @@
+[leafseg] PV Tomato___Bacterial_spot        done (running total 120)
+[leafseg] PV Tomato___Early_blight          done (running total 240)
+[leafseg] PV Tomato___Late_blight           done (running total 360)
+[leafseg] PV Tomato___Leaf_Mold             done (running total 480)
+[leafseg] PV Tomato___Septoria_leaf_spot    done (running total 600)
+[leafseg] PV Tomato___Spider_mites Two-spot done (running total 720)
+[leafseg] PV Tomato___Target_Spot           done (running total 840)
+[leafseg] PV Tomato___Tomato_Yellow_Leaf_Cu done (running total 960)
+[leafseg] PV Tomato___Tomato_mosaic_virus   done (running total 1080)
+[leafseg] PV Tomato___healthy               done (running total 1200)
+[leafseg] DONE — 1647 leaf-segmentation images in /Users/saumyathacker/Desktop/minor-project/data/leafseg_tomato

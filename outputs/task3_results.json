@@ -1,0 +1,255 @@
+{
+ "Pseudo-label U-Net (M2, PlantVillage pseudo-masks)": {
+  "model": "pseudo_unet",
+  "params_M": 0.487297,
+  "train_data": "PlantVillage 800 leaves, pseudo-masks (no human labels)",
+  "val": {
+   "threshold": 0.2,
+   "micro": {
+    "iou": 0.20657118025028762,
+    "dice": 0.34241026742812986,
+    "precision": 0.29996439955372994,
+    "recall": 0.39884853956067834
+   },
+   "mean_per_image": {
+    "iou": 0.2005220076499663,
+    "dice": 0.29884135497587105,
+    "precision": 0.36011870950087754,
+    "recall": 0.4083505756652667
+   },
+   "n": 73
+  },
+  "test": {
+   "threshold": 0.2,
+   "micro": {
+    "iou": 0.155539165765963,
+    "dice": 0.2692062205660714,
+    "precision": 0.29043401294720717,
+    "recall": 0.250870147103793
+   },
+   "mean_per_image": {
+    "iou": 0.16484724426135378,
+    "dice": 0.251203573040399,
+    "precision": 0.33074207348293,
+    "recall": 0.3141491060009725
+   },
+   "n": 133
+  },
+  "test_thr0.5": {
+   "threshold": 0.5,
+   "micro": {
+    "iou": 0.14377503922425697,
+    "dice": 0.25140440085450644,
+    "precision": 0.29964568627832733,
+    "recall": 0.21654229780107373
+   },
+   "mean_per_image": {
+    "iou": 0.1511896279445819,
+    "dice": 0.23124180076928125,
+    "precision": 0.337972726254326,
+    "recall": 0.27003558399747996
+   },
+   "n": 133
+  }
+ },
+ "Unsupervised colour pipeline (M2 pseudo-mask generator)": {
+  "model": "unsupervised",
+  "params_M": 0.0,
+  "train_data": "none (Lab colour thresholds)",
+  "test": {
+   "threshold": 0.5,
+   "micro": {
+    "iou": 0.17124812957796784,
+    "dice": 0.2924198984884153,
+    "precision": 0.349556481710887,
+    "recall": 0.25133762955759936
+   },
+   "mean_per_image": {
+    "iou": 0.17538168522626157,
+    "dice": 0.2577149685900754,
+    "precision": 0.3672018641562226,
+    "recall": 0.2781296354888503
+   },
+   "n": 133
+  },
+  "test_thr0.5": {
+   "threshold": 0.5,
+   "micro": {
+    "iou": 0.17124812957796784,
+    "dice": 0.2924198984884153,
+    "precision": 0.349556481710887,
+    "recall": 0.25133762955759936
+   },
+   "mean_per_image": {
+    "iou": 0.17538168522626157,
+    "dice": 0.2577149685900754,
+    "precision": 0.3672018641562226,
+    "recall": 0.2781296354888503
+   },
+   "n": 133
+  }
+ },
+ "U-Net ResNet34 (ImageNet)": {
+  "model": "resnet34",
+  "params_M": 24.436369,
+  "best_epoch": 36,
+  "train_data": "PlantSeg tomato train (451, human masks)",
+  "val": {
+   "threshold": 0.35,
+   "micro": {
+    "iou": 0.5860075341184391,
+    "dice": 0.7389719424557002,
+    "precision": 0.7249603951546357,
+    "recall": 0.753535775503799
+   },
+   "mean_per_image": {
+    "iou": 0.5838429206900448,
+    "dice": 0.7152869253586288,
+    "precision": 0.7173258296442635,
+    "recall": 0.7722813750669553
+   },
+   "n": 73
+  },
+  "test": {
+   "threshold": 0.35,
+   "micro": {
+    "iou": 0.5535720480837013,
+    "dice": 0.7126441915153158,
+    "precision": 0.7349864297872319,
+    "recall": 0.6916202068155992
+   },
+   "mean_per_image": {
+    "iou": 0.5541458766598245,
+    "dice": 0.690311907618869,
+    "precision": 0.7208056859250945,
+    "recall": 0.741067762285403
+   },
+   "n": 133
+  },
+  "test_thr0.5": {
+   "threshold": 0.5,
+   "micro": {
+    "iou": 0.5403786470459161,
+    "dice": 0.7016179406047146,
+    "precision": 0.7836220912473328,
+    "recall": 0.6351509361279404
+   },
+   "mean_per_image": {
+    "iou": 0.5453268815382201,
+    "dice": 0.6800503817600368,
+    "precision": 0.7602792997676076,
+    "recall": 0.6832323062211213
+   },
+   "n": 133
+  }
+ },
+ "Basic U-Net (scratch)": {
+  "model": "basic",
+  "params_M": 1.942577,
+  "best_epoch": 54,
+  "train_data": "PlantSeg tomato train (451, human masks)",
+  "val": {
+   "threshold": 0.5,
+   "micro": {
+    "iou": 0.4278122744885003,
+    "dice": 0.5992556334364891,
+    "precision": 0.531694055395625,
+    "recall": 0.6864864526965273
+   },
+   "mean_per_image": {
+    "iou": 0.438204185467443,
+    "dice": 0.5736867996388973,
+    "precision": 0.5716645700065458,
+    "recall": 0.7288297720252345
+   },
+   "n": 73
+  },
+  "test": {
+   "threshold": 0.5,
+   "micro": {
+    "iou": 0.41149798479536076,
+    "dice": 0.5830656355560009,
+    "precision": 0.5605665009285141,
+    "recall": 0.6074463600760908
+   },
+   "mean_per_image": {
+    "iou": 0.4101302000534775,
+    "dice": 0.5476088947576279,
+    "precision": 0.565443040614102,
+    "recall": 0.6629766732098658
+   },
+   "n": 133
+  },
+  "test_thr0.5": {
+   "threshold": 0.5,
+   "micro": {
+    "iou": 0.41149798479536076,
+    "dice": 0.5830656355560009,
+    "precision": 0.5605665009285141,
+    "recall": 0.6074463600760908
+   },
+   "mean_per_image": {
+    "iou": 0.4101302000534775,
+    "dice": 0.5476088947576279,
+    "precision": 0.565443040614102,
+    "recall": 0.6629766732098658
+   },
+   "n": 133
+  }
+ },
+ "U-Net ResNet34 + healthy negatives": {
+  "model": "resnet34_hneg",
+  "params_M": 24.4,
+  "best_epoch": 16,
+  "train_data": "PlantSeg train (451) + 698 healthy photos (empty masks)",
+  "val": {
+   "threshold": 0.45,
+   "micro": {
+    "iou": 0.587615342885054,
+    "dice": 0.7402490099613485,
+    "precision": 0.7253328169868077,
+    "recall": 0.7557915757017661
+   },
+   "mean_per_image": {
+    "iou": 0.5789052205864,
+    "dice": 0.7111326311734743,
+    "precision": 0.7182008033736759,
+    "recall": 0.7678783734629215
+   },
+   "n": 73
+  },
+  "test": {
+   "threshold": 0.45,
+   "micro": {
+    "iou": 0.556561555222158,
+    "dice": 0.7151166664176329,
+    "precision": 0.7393948720434277,
+    "recall": 0.6923821351353344
+   },
+   "mean_per_image": {
+    "iou": 0.5535055162381424,
+    "dice": 0.6900741836212658,
+    "precision": 0.7249412423478081,
+    "recall": 0.7314077720500793
+   },
+   "n": 133
+  },
+  "test_thr0.5": {
+   "threshold": 0.5,
+   "micro": {
+    "iou": 0.5519078770738154,
+    "dice": 0.7112637099496651,
+    "precision": 0.755990772785004,
+    "recall": 0.6715334388951075
+   },
+   "mean_per_image": {
+    "iou": 0.5511081450819757,
+    "dice": 0.6869467140551038,
+    "precision": 0.7395538588219795,
+    "recall": 0.7112499922805721
+   },
+   "n": 133
+  },
+  "healthy_val_fp": 0.0016345457455921406
+ }
+}

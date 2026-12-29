@@ -1,0 +1,41 @@
+{
+ "models": [
+  "s4_dinov2_vits",
+  "s4_convnext_tiny"
+ ],
+ "best": {
+  "w": {
+   "s4_dinov2_vits": 0.5,
+   "s4_convnext_tiny": 0.5
+  },
+  "tta": false,
+  "n": 591,
+  "field_acc_mean": 0.8206685683025946,
+  "field_f1_mean": 0.8084665067103572,
+  "field_acc_pooled": 0.8375634517766497
+ },
+ "grid": [
+  {
+   "w": {
+    "s4_dinov2_vits": 0.5,
+    "s4_convnext_tiny": 0.5
+   },
+   "tta": false,
+   "n": 591,
+   "field_acc_mean": 0.8206685683025946,
+   "field_f1_mean": 0.8084665067103572,
+   "field_acc_pooled": 0.8375634517766497
+  },
+  {
+   "w": {
+    "s4_dinov2_vits": 0.5,
+    "s4_convnext_tiny": 0.5
+   },
+   "tta": true,
+   "n": 591,
+   "field_acc_mean": 0.820222139731166,
+   "field_f1_mean": 0.8101734106214281,
+   "field_acc_pooled": 0.8375634517766497
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+/Users/saumyathacker/Desktop/minor-project/venv/lib/python3.10/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/saumyathacker/Desktop/minor-project/venv/lib/python3.10/site-packages/torchvision/transforms/functional.py:154: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:219.)
+  img = torch.from_numpy(pic.transpose((2, 0, 1))).contiguous()
+[sam] 25/350 2.80s/img eta 15 min
+[sam] 50/350 2.60s/img eta 13 min
+[sam] 75/350 2.57s/img eta 12 min
+[sam] 100/350 2.54s/img eta 11 min
+[sam] 125/350 2.52s/img eta 9 min
+[sam] 150/350 2.48s/img eta 8 min
+[sam] 175/350 2.44s/img eta 7 min
+[sam] 200/350 2.43s/img eta 6 min
+[sam] 225/350 2.44s/img eta 5 min
+[sam] 250/350 2.43s/img eta 4 min
+[sam] 275/350 2.42s/img eta 3 min
+[sam] 300/350 2.41s/img eta 2 min
+[sam] 325/350 2.40s/img eta 1 min
+[sam] 350/350 2.40s/img eta 0 min
+[crops] candidates/img mean 1.68, no-candidate imgs 50/2273
+[crops] VAL full image only        acc_mean=0.8207 f1=0.8085
+[crops] VAL mean, alpha=0.25       acc_mean=0.7478 f1=0.7414
+[crops] VAL conf, alpha=0.25       acc_mean=0.7526 f1=0.7451
+[crops] VAL area, alpha=0.25       acc_mean=0.7585 f1=0.7498
+[crops] VAL mean, alpha=0.5        acc_mean=0.7888 f1=0.7776
+[crops] VAL conf, alpha=0.5        acc_mean=0.7881 f1=0.7764
+[crops] VAL area, alpha=0.5        acc_mean=0.7895 f1=0.7781
+[crops] VAL mean, alpha=0.75       acc_mean=0.8073 f1=0.7995
+[crops] VAL conf, alpha=0.75       acc_mean=0.8073 f1=0.7995
+[crops] VAL area, alpha=0.75       acc_mean=0.8073 f1=0.7995
+# Field-accuracy leaderboard (tomato)
+
+Selection on field-VAL only; FIELD-TEST scored once per model.
+Field acc = mean of PlantDoc / CCMT / PlantSeg test accuracies (domain-balanced). Pooled = accuracy over all 1,682 field test images.
+
+| Model | TTA | PV-val (lab) | FIELD acc (mean) | FIELD macro-F1 (mean) | FIELD pooled | PlantDoc | CCMT | PlantSeg | lab−field gap |
+|---|---|---|---|---|---|---|---|---|---|
+| Baseline | no | 93.5% | **28.0%** | 18.3% | 32.0% | 20.5% | 34.6% | 28.8% | 65.5 pts |
+| Baseline +TTA | yes | 94.9% | **29.0%** | 19.2% | 33.5% | 21.7% | 36.4% | 28.8% | 65.9 pts |
+| E4 | no | 92.1% | **39.6%** | 38.2% | 36.9% | 40.7% | 35.6% | 42.4% | 52.6 pts |
+| E4 +TTA | yes | 93.2% | **42.5%** | 40.5% | 39.2% | 44.5% | 37.6% | 45.6% | 50.6 pts |
+| E5 | no | 90.9% | **49.2%** | 45.7% | 56.1% | 35.7% | 60.7% | 51.2% | 41.7 pts |
+| E5 +TTA | yes | 92.5% | **50.7%** | 45.8% | 56.9% | 39.2% | 61.0% | 52.0% | 41.7 pts |
+| s1 (epoch_12) +TTA | yes | 93.1% | **62.3%** | 58.7% | 66.3% | 50.2% | 69.5% | 67.2% | 30.8 pts |
+| s2_dinov2_vits (epoch_08) +TTA | yes | 98.6% | **74.7%** | 74.8% | 78.8% | 64.6% | 81.8% | 77.6% | 23.9 pts |
+| s4_dinov2_vits (epoch_13) | no | 98.6% | **75.3%** | 74.9% | 78.8% | 64.3% | 81.7% | 80.0% | 23.3 pts |
+| ens_dino+cnx+cnxP (w=0.8/0.0/0.2) +TTA | yes | 98.7% | **75.4%** | 75.5% | 79.7% | 65.0% | 82.8% | 78.4% | 23.3 pts |
+| s4_convnext_tiny (epoch_12) | no | 99.4% | **75.4%** | 74.5% | 82.6% | 63.1% | 87.2% | 76.0% | 24.0 pts |
+| s2_convnext_tiny (epoch_08) | no | 99.0% | **75.4%** | 74.8% | 80.4% | 63.1% | 84.0% | 79.2% | 23.5 pts |
+| s3_convnext_tiny (epoch_08) +TTA | yes | 98.5% | **75.5%** | 76.0% | 81.2% | 64.6% | 85.0% | 76.8% | 23.0 pts |
+| ens_dinov2+convnext (w_cnx=0.4) +TTA | yes | 99.0% | **76.8%** | 76.9% | 80.8% | 67.7% | 83.6% | 79.2% | 22.2 pts |
+| ens_dino16+cnx16 (equal) | no | 99.2% | **78.1%** | 78.1% | 83.5% | 65.4% | 87.4% | 81.6% | 21.1 pts |
+| leafcrops on ens16 (full image only) | no | 99.5% | **78.1%** | 78.1% | 83.5% | 65.4% | 87.4% | 81.6% | 21.4 pts |
+[crops] TEST leafcrops on ens16 (full image only): field_acc_mean=0.7813 pv_subset=0.9950 (full-image pv all=0.9923)
+STATUS: leafcrops complete.
